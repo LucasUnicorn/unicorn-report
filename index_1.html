@@ -1,0 +1,532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex,nofollow">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Unicorn Report - Issue 01</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --navy:#191e28; --steel:#546787; --muted:#4d5b72; --blue:#2483c4; --blue-dk:#1c6ea8; --cyan:#00ACE9;
+  --white:#fff; --off:#f9f9f9; --ice:#f0fbff; --ice-2:#e8f6ff; --line:#cae8f2; --sky:#abe5fa;
+  --r-card:16px; --r-btn:6px;
+  --shadow-soft:0 1px 2px rgba(25,30,40,.04),0 12px 32px -12px rgba(25,30,40,.14);
+  --shadow-lift:0 2px 4px rgba(25,30,40,.05),0 28px 60px -24px rgba(25,30,40,.28);
+  --letter:700px; --rail:320px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Gotham,Montserrat,Arial,sans-serif;color:var(--navy);background:#fff;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--blue-dk)}
+h1,h2,h3{font-weight:900;line-height:1.12;letter-spacing:-.01em;margin:0;text-wrap:balance}
+p{margin:0 0 16px;color:var(--navy)}
+.preview-bar{background:var(--navy);color:#cfe9f7;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:7px 12px}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));z-index:50}
+
+/* hero */
+.hero{background:
+  linear-gradient(rgba(36,131,196,.06) 1px,transparent 1px) 0 0/100% 52px,
+  linear-gradient(90deg,rgba(36,131,196,.06) 1px,transparent 1px) 0 0/52px 100%,
+  linear-gradient(180deg,#c9edfb 0%,#e8f6ff 55%,#fff 100%);
+  padding:22px 20px 40px}
+.wrap{max-width:1080px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:38px}
+.mark{font-weight:900;font-size:21px;letter-spacing:.04em;line-height:1;color:var(--navy);text-decoration:none}
+.mark img{display:block;height:auto}
+.issue{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--steel)}
+.jump{display:inline-block;margin-top:22px;font-weight:800;font-size:15px;color:var(--blue-dk);text-decoration:none;border-bottom:2px solid var(--sky);padding-bottom:2px}
+.jump:hover{border-color:var(--blue)}
+.btn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;font-size:14px;padding:11px 18px;border-radius:var(--r-btn);text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:background .15s,transform .15s}
+.btn:hover{background:var(--blue-dk);transform:translateY(-1px)}
+.btn.lg{font-size:16px;padding:15px 26px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.hero-in{text-align:center;max-width:860px;margin:0 auto}
+.hero h1{font-size:clamp(32px,5.2vw,50px);margin:14px 0 18px}
+.hero h1 span{color:var(--blue)}
+.hero .sub{font-size:19px;color:var(--muted);max-width:640px;margin:0 auto 24px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 10px;font-size:13px;font-weight:700;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-soft)}
+.pill i{width:20px;height:20px;border-radius:50%;background:var(--blue);display:grid;place-items:center;flex:none}
+.pill i:after{content:"";width:8px;height:4px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translateY(-1px)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:860px;margin:34px auto 0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);padding:16px 18px;text-align:left;box-shadow:var(--shadow-soft)}
+.stat b{display:block;font-size:30px;font-weight:900;color:var(--blue);line-height:1.1}
+.stat span{font-size:13px;color:var(--muted);line-height:1.35;display:block;margin-top:4px}
+
+/* layout */
+.layout{display:grid;grid-template-columns:minmax(0,var(--letter)) var(--rail);gap:44px;justify-content:center;padding:36px 20px 20px}
+.rail{position:sticky;top:24px;align-self:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow-soft)}
+.toc{padding:18px 18px 12px}
+.toc h4{margin:0 0 10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:800}
+.toc a{display:flex;gap:10px;align-items:baseline;padding:7px 8px;border-radius:8px;text-decoration:none;color:var(--muted);font-size:14px;font-weight:600;line-height:1.3}
+.toc a b{font-weight:800;color:var(--steel);font-size:11px;width:18px;flex:none}
+.toc a.on{background:var(--ice);color:var(--navy)}
+.toc a.on b{color:var(--blue)}
+.apply{margin-top:14px;padding:18px;background:linear-gradient(180deg,var(--ice),#fff)}
+.apply h4{margin:0 0 4px;font-size:17px;font-weight:900}
+.apply p{font-size:13px;color:var(--muted);margin-bottom:12px;line-height:1.45}
+.apply .btn{display:block;text-align:center}
+.apply small{display:block;font-size:11.5px;color:var(--steel);margin-top:10px;line-height:1.4}
+
+section{padding:26px 0 30px;border-bottom:1px solid var(--ice-2)}
+section:last-of-type{border-bottom:0}
+.num{display:inline-flex;align-items:center;gap:10px;margin-bottom:12px}
+.num b{background:var(--ice-2);color:var(--blue-dk);font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;letter-spacing:.08em}
+h2{font-size:clamp(26px,3.6vw,33px);margin-bottom:14px}
+h3{font-size:19px;font-weight:800;margin:22px 0 8px}
+.lede{font-size:19px;line-height:1.55}
+.hl{font-weight:700;background:linear-gradient(transparent 62%,var(--sky) 62%)}
+.src{font-size:12.5px;color:var(--steel);font-weight:600;margin-top:10px}
+.src a{color:var(--steel)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--ice-2);color:var(--blue-dk)}
+.tag.g{background:#e6f7ee;color:#17754a}
+.tag.a{background:#fff3df;color:#8a5a00}
+
+.box{padding:20px 22px;margin:18px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.fix{padding:16px 18px}
+.fix h4{margin:8px 0 6px;font-size:16px;font-weight:800;line-height:1.25}
+.fix p{font-size:14.5px;color:var(--muted);margin:0;line-height:1.5}
+
+/* concept checker */
+.tool{background:linear-gradient(180deg,var(--ice),#fff);padding:22px}
+.tool h4{margin:0 0 4px;font-size:18px;font-weight:900}
+.tool .hint{font-size:14px;color:var(--muted);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:14px;font-weight:700;padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--navy);cursor:pointer;transition:all .15s}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.verdict{margin-top:14px;padding:14px 16px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:15px}
+.verdict b{display:block;font-size:17px;font-weight:900;margin-bottom:2px}
+.verdict.no b{color:#b4551a}.verdict.yes b{color:#17754a}
+
+/* watch list */
+.watch{display:grid;gap:10px;margin-top:16px}
+.w{padding:0;overflow:hidden}
+.w button{all:unset;box-sizing:border-box;width:100%;display:flex;gap:12px;align-items:center;padding:15px 18px;cursor:pointer;font-weight:800;font-size:16px;line-height:1.3}
+.w button:focus-visible,.chip:focus-visible,.btn:focus-visible,.frame:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.w button .tag{flex:none}
+.w button:after{content:"+";margin-left:auto;font-size:22px;font-weight:500;color:var(--blue);transition:transform .2s}
+.w.open button:after{transform:rotate(45deg)}
+.w .body{display:none;padding:0 18px 16px;font-size:15px;color:var(--muted)}
+.w.open .body{display:block}
+.w .body p{color:var(--muted);margin-bottom:8px}
+.w .body strong{color:var(--navy)}
+
+/* thread */
+.thread{padding:18px;background:var(--off)}
+.msg{display:flex;gap:12px;margin-bottom:12px}
+.av{width:36px;height:36px;border-radius:10px;background:var(--navy);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;flex:none}
+.av.b{background:var(--blue)}.av.c{background:var(--cyan)}.av.s{background:var(--steel)}
+.bub{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:14.5px;line-height:1.5;flex:1}
+.bub .who{font-weight:800;font-size:13px;display:flex;gap:8px;align-items:baseline;margin-bottom:3px}
+.bub .who span{font-weight:600;color:var(--steel);font-size:12px}
+.reply{opacity:0;transform:translateY(8px);transition:opacity .45s,transform .45s}
+.reply.show{opacity:1;transform:none}
+.thread-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+
+/* calc */
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin-top:12px}
+.calc label{font-size:13px;font-weight:700;color:var(--muted);display:block}
+.calc input{width:100%;font:inherit;font-weight:700;font-size:16px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;margin-top:4px;color:var(--navy);background:#fff}
+.calc input:focus{outline:3px solid var(--sky);border-color:var(--blue)}
+.out{grid-column:1/-1;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.out b{font-size:30px;font-weight:900;color:var(--blue);font-variant-numeric:tabular-nums}
+.out span{font-size:14px;color:var(--muted);line-height:1.4}
+
+/* posts */
+.post{display:block;padding:18px 20px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+.post:hover{transform:translateY(-2px);box-shadow:var(--shadow-lift)}
+.post h4{margin:8px 0 6px;font-size:17px;font-weight:800;line-height:1.25}
+.post p{font-size:14.5px;color:var(--muted);margin:0 0 8px;line-height:1.5}
+.post em{font-style:normal;font-weight:700;color:var(--blue-dk);font-size:13.5px}
+
+/* frames */
+.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 0}
+.frame{font:inherit;text-align:left;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--navy)}
+.frame small{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--steel)}
+.frame b{font-size:15.5px;font-weight:800}
+.frame[aria-selected=true]{border-color:var(--blue);background:var(--ice)}
+.frame[aria-selected=true] small{color:var(--blue)}
+.frame-out{margin-top:10px;padding:14px 16px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:15px;color:var(--muted)}
+.quote{border-left:4px solid var(--blue);padding:4px 0 4px 16px;margin:16px 0;font-size:16px;color:var(--navy);font-weight:500}
+
+.video{display:flex;gap:16px;align-items:center;padding:18px 20px;margin:16px 0;text-decoration:none;color:inherit;background:linear-gradient(120deg,var(--navy),#243247);border-color:var(--navy)}
+.video b{display:block;color:#fff;font-size:17px;font-weight:800;line-height:1.25}
+.video small{color:#b9c8dd;font-size:13px}
+.playbtn{width:54px;height:54px;border-radius:50%;background:var(--blue);flex:none;display:grid;place-items:center;box-shadow:0 0 0 8px rgba(36,131,196,.25)}
+.playbtn:after{content:"";border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+
+/* challenge */
+.quiz{padding:24px;background:linear-gradient(180deg,var(--ice),#fff)}
+.qtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.dots{display:flex;gap:6px}
+.dots i{width:28px;height:6px;border-radius:3px;background:var(--line)}
+.dots i.r{background:#2aa56b}.dots i.x{background:#e08a4a}.dots i.c{background:var(--blue)}
+.qscore{font-size:13px;font-weight:800;color:var(--steel)}
+.qctx{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.quiz h4{margin:6px 0 14px;font-size:20px;font-weight:900;line-height:1.25}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;font:inherit;font-size:15.5px;font-weight:600;line-height:1.4;color:var(--navy);background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:8px;cursor:pointer;transition:border-color .15s,transform .15s}
+.opt:hover:not(:disabled){border-color:var(--blue);transform:translateX(2px)}
+.opt:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.opt span{flex:none;width:24px;height:24px;border-radius:6px;border:1.5px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--blue-dk)}
+.opt:disabled{cursor:default;opacity:.6}
+.opt.right{border-color:#2aa56b;background:#eefaf3;opacity:1}
+.opt.wrong{border-color:#e08a4a;background:#fff6ee;opacity:1}
+.reveal{margin-top:12px;padding:14px 16px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:15px;color:var(--muted)}
+.reveal b{display:block;color:var(--navy);font-size:16px;font-weight:900;margin-bottom:3px}
+.quiz .btn{margin-top:14px}
+.final{text-align:center;padding:10px 0}
+.final .big{font-size:56px;font-weight:900;color:var(--blue);line-height:1}
+.final h4{margin:10px 0 6px}
+.final p{color:var(--muted);max-width:480px;margin:0 auto 6px}
+.side{margin-top:14px;padding:18px;background:linear-gradient(180deg,var(--ice),#fff)}
+.side h4{margin:0 0 4px;font-size:16px;font-weight:900}
+.side p{font-size:13px;color:var(--muted);margin-bottom:10px;line-height:1.45}
+.side a{font-weight:800;font-size:14px}
+
+/* closing */
+.close{background:
+  linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/100% 52px,
+  linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/52px 100%,var(--navy);
+  color:#fff;text-align:center;padding:56px 20px;margin-top:20px}
+.close h2{color:#fff;max-width:720px;margin:0 auto 12px}
+.close p{color:#c5d3e6;max-width:600px;margin:0 auto 22px}
+.close small{display:block;margin-top:14px;color:#8ea2bf;font-size:13px}
+footer{text-align:center;font-size:12.5px;color:var(--steel);padding:22px 20px 34px}
+
+.fade{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.fade.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.fade,.reply{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:980px){
+  .layout{grid-template-columns:minmax(0,var(--letter))}
+  .rail{display:none}
+}
+@media (max-width:640px){
+  body{font-size:16px}
+  .stats{grid-template-columns:1fr 1fr}
+  .grid2,.calc,.frames,.thread-meta{grid-template-columns:1fr}
+  .top .btn{padding:9px 12px;font-size:13px}
+}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+<div class="preview-bar">V1 preview for internal review - not yet public</div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="mark" href="https://www.unicornmarketers.com/"><img src="data:image/png;base64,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" alt="Unicorn Marketers" width="168"></a>
+      <span class="issue">Issue 01 · Nov 19, 2026</span>
+    </div>
+    <div class="hero-in">
+      <div class="eyebrow">The Unicorn Report</div>
+      <h1>Your Best Ads Are Dying Faster. <span>Here's What the Top 1% Are Doing About It.</span></h1>
+      <p class="sub">Every two weeks we open the door to our private mastermind, where vetted top 1% ad operators trade what's working, what broke and what they're building. This is what they talked about.</p>
+      <div class="pills">
+        <div class="pill"><i></i>Field notes from live ad accounts</div>
+        <div class="pill"><i></i>Platform changes before they hit your CPA</div>
+        <div class="pill"><i></i>Playbooks you can run this week</div>
+      </div>
+      <a class="jump" href="#challenge">Think you know paid ads? Take the 5-question challenge</a>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+<main>
+
+<section id="letter" class="fade">
+  <p class="lede">Twice a week on live calls, and every day in a private Slack channel, the top 1% of ad operators compare notes from real accounts. <span class="hl">This report is the best of what they shared in the last two weeks.</span></p>
+  <p>Names of our marketers and their clients are removed. The lessons are not.</p>
+</section>
+
+<section id="signal" class="fade">
+  <div class="num"><b>01</b><span class="eyebrow">The Signal</span></div>
+  <h2>Proven winners are burning out, and "relaunch the old ad" stopped working</h2>
+  <p class="lede">The most active thread of the past two weeks started with a simple observation: creative that used to run for a year is now fading in weeks.</p>
+  <p>One Unicorn manages a food subscription brand that had recycled the same video ads for a couple of years. They always came back strong. Over the last few months they work briefly or not at all. Another, on a real estate offer, watched three top ads with more than $50K in combined spend die at the same time, after close to a year of steady performance. Her CPA began climbing around the time Meta's latest Andromeda update rolled out, and Meta started flagging the account for low creative diversity.</p>
+  <p>Nobody in the room claimed certainty about the cause. What they did agree on is the job: <span class="hl">Meta now finds buyers through the ads you give it, so fewer distinct ads means a smaller pool of buyers.</span></p>
+
+  <h3>Four fixes our operators are running right now</h3>
+  <div class="grid2">
+    <div class="card fix"><span class="tag">Fix 1</span><h4>Name the buyer in the first line</h4><p>Keep the winning video. Rewrite the hook and copy to call out exactly who it's for. Vague ads now collect vague traffic.</p></div>
+    <div class="card fix"><span class="tag">Fix 2</span><h4>Recut the winners</h4><p>One operator had AI catalog his best videos, then spliced the strongest scenes into new sequences. Same proven footage, new ad as far as Meta is concerned.</p></div>
+    <div class="card fix"><span class="tag">Fix 3</span><h4>Track reach per dollar</h4><p>Add a custom column: reach divided by spend. When it drops, your ads are circling the same pocket of people, and fatigue follows. A single-interest ad set running beside your broad one can pull purchases from outside that pocket.</p></div>
+    <div class="card fix"><span class="tag">Fix 4</span><h4>Turn organic formats into ads</h4><p>Formats already winning in the feed organically are being rebuilt as paid ads to widen the mix. Early results are positive.</p></div>
+  </div>
+  <p>One more thing spotted this morning: Meta has started showing a creative diversity readout inside the ad builder, with the angles it thinks your set is missing. Our operators are already planning a split test of "fill every angle Meta suggests" against a single upload.</p>
+
+  <div class="card tool">
+    <h4>Is it a new concept, or a new coat of paint?</h4>
+    <p class="hint">Think of the last "new" ad your team launched. Compared with your current winner, tap what changed.</p>
+    <div class="chips" id="chips">
+      <button class="chip" aria-pressed="false" data-k="1">A different person</button>
+      <button class="chip" aria-pressed="false" data-k="1">A different problem</button>
+      <button class="chip" aria-pressed="false" data-k="1">A different promise</button>
+      <button class="chip" aria-pressed="false" data-k="1">A different format</button>
+      <button class="chip" aria-pressed="false" data-k="0">Headline or color swap</button>
+    </div>
+    <div class="verdict" id="verdict" aria-live="polite"><b>Tap what changed</b>Meta judges your ads by how different they are, not how many you have.</div>
+  </div>
+  <p class="src">Related reading: <a href="https://www.unicornmarketers.com/blog/how-to-hire-a-meta-ads-expert">Hire for what Meta can't automate</a></p>
+</section>
+
+<section id="watch" class="fade">
+  <div class="num"><b>02</b><span class="eyebrow">Platform Watch</span></div>
+  <h2>Five changes our operators caught in live accounts</h2>
+  <p>None of these came from a press release. Each was flagged by a Unicorn inside a client account, then confirmed or challenged by others within hours.</p>
+  <div class="watch" id="watchlist">
+    <div class="card w open">
+      <button aria-expanded="true"><span class="tag a">Meta</span>Lead forms are being rejected for location and age questions</button>
+      <div class="body"><p><strong>What we saw:</strong> A home services rebate campaign had every ad on one form rejected, including exact copies of ads that were live and approved. A second review didn't help.</p><p><strong>The fix:</strong> Two Unicorns traced it to the form, not the creative. Zip code and "which city do you live in" questions are common triggers. Removing the city question got the ads approved the same day. Rephrase as a yes or no ("Do you live near X?") and replace the form on every ad that uses it.</p></div>
+    </div>
+    <div class="card w">
+      <button aria-expanded="false"><span class="tag a">Meta</span>Placement controls are turning into bids</button>
+      <div class="body"><p><strong>What we saw:</strong> In some accounts, excluding a placement now means setting a negative 100% bid on it instead of unchecking a box. Several operators see it on client accounts.</p><p><strong>What to do:</strong> No performance difference in early tests. Treat it as one more reason to review placements weekly.</p></div>
+    </div>
+    <div class="card w">
+      <button aria-expanded="false"><span class="tag a">Meta</span>Audience Network traffic is surging, and it doesn't convert</button>
+      <div class="body"><p><strong>What we saw:</strong> Across multiple accounts, Audience Network volume jumped. Click-through rates looked great. Sales did not move.</p><p><strong>What to do:</strong> If your CTR improved while conversions stayed flat, break results down by placement before you celebrate. One operator who normally runs all placements now excludes it by default.</p></div>
+    </div>
+    <div class="card w">
+      <button aria-expanded="false"><span class="tag g">Reddit</span>Cheap reach, weak return: a $10K test</button>
+      <div class="body"><p><strong>What we saw:</strong> About $10K through Reddit's automated campaigns in a month. Under 1x ROAS after scaling, but steady conversions and far cheaper CPMs than Meta. A second operator saw it fail on high-ticket furniture.</p><p><strong>What to do:</strong> Test it as a top-of-funnel channel with clear eyes, not as a ROAS engine. Targeting by subreddit and search keyword is the draw.</p></div>
+    </div>
+    <div class="card w">
+      <button aria-expanded="false"><span class="tag">Google</span>Performance Max: check where the money lands</button>
+      <div class="body"><p><strong>What we saw:</strong> Questions about new PMax betas led to a practical rule from one of our Google specialists.</p><p><strong>What to do:</strong> Use the channel performance view to confirm most spend lands in Search and Shopping. A second PMax campaign can push your evergreen one into less efficient networks.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="ask" class="fade">
+  <div class="num"><b>03</b><span class="eyebrow">Ask the Mastermind</span></div>
+  <h2>"Meta is crushing it. Google has spent $540 for zero leads."</h2>
+  <p>This is what the room looks like when one operator gets stuck. A Unicorn running ads for a residential roofing contractor posted this at 6:41 PM on a Monday. Watch how fast the answers came.</p>
+  <div class="card thread" id="thread">
+    <div class="msg"><div class="av">UM</div><div class="bub"><div class="who">Unicorn Marketer <span>Home services · 6:41 PM</span></div>Roofing client, $25K to $30K jobs. Meta is producing leads at about $100. Google Search is two weeks old: 57 clicks, zero leads. The same form that converts on Meta isn't converting from search. Gut check?</div></div>
+    <div class="msg reply"><div class="av b">G1</div><div class="bub"><div class="who">Unicorn · Google specialist <span>6:43 PM</span></div>Don't bid for clicks. Switch to maximizing conversions and give it three to five days before judging delivery.</div></div>
+    <div class="msg reply"><div class="av c">G2</div><div class="bub"><div class="who">Unicorn · Lead gen <span>6:53 PM</span></div>What search terms are you winning? Are they high intent?</div></div>
+    <div class="msg reply"><div class="av">UM</div><div class="bub"><div class="who">Unicorn Marketer <span>6:58 PM</span></div>That's the problem. Only about 2 of the 18 visible clicks were real buyers. The rest were DIY research and competitor names. We show up for the high-intent searches but barely get clicked.</div></div>
+    <div class="msg reply"><div class="av c">G2</div><div class="bub"><div class="who">Unicorn · Lead gen <span>7:00 PM</span></div>Then you're winning the junk and losing the searches that matter. Exact match only on high-intent terms. If search is too expensive in that market, try Performance Max with your best Meta creative.</div></div>
+    <div class="msg reply"><div class="av s">G3</div><div class="bub"><div class="who">Unicorn · Unit economics <span>Overnight</span></div>Run the landing page through Keyword Planner and see what Google thinks you sell. If the page's metadata is weak, Google can't match you to the right searches.</div></div>
+    <button class="btn" id="play">Play the thread</button>
+  </div>
+  <div class="thread-meta">
+    <div class="stat"><b>&lt;2 min</b><span>to the first reply</span></div>
+    <div class="stat"><b>20</b><span>replies in about 24 hours</span></div>
+    <div class="stat"><b>4</b><span>specialists weighed in</span></div>
+  </div>
+  <p style="margin-top:16px">The changes are in flight now. We'll report what happened in the next issue. The point for you: <span class="hl">your account is never one person's best guess.</span></p>
+</section>
+
+<section id="wins" class="fade">
+  <div class="num"><b>04</b><span class="eyebrow">Wins from the Field</span></div>
+  <h2>Simple beat polished. Again.</h2>
+  <div class="grid2">
+    <div class="card fix"><span class="tag g">9.82x ROAS</span><h4>HVAC account, built from zero</h4><p>No history and no learnings to start from. After several rounds of testing, the plain creatives beat the polished ones. The other half of the win was outside the ad account: the client brought in stronger salespeople and close rates rose. Lead quality and close rate travel together.</p></div>
+    <div class="card fix"><span class="tag g">Back to profit</span><h4>A supplement page Meta kept restricting</h4><p>A compliance-restricted product reached positive ROAS on Meta with a custom landing page. What moved it: compliant copy, leading with ingredients, and treating "how to use it" as a clarity point instead of an afterthought.</p></div>
+    <div class="card fix"><span class="tag">Ad of the week</span><h4>Five colors on a rail, three words of copy</h4><p>The top performer for a merino apparel brand was a bundle ad with no model: five colors hanging on a rail and the line "Mix. Match. Save." It answers a new customer's first question, which is whether they can get more than one.</p></div>
+    <div class="card fix"><span class="tag">Client voice</span><h4>Four 5-star client reviews in three weeks</h4><p>Since October 30, four different Unicorns earned 5-star reviews from the businesses they work with.</p></div>
+  </div>
+  <div class="quote">The pattern across the HVAC account, the bundle ad and a teardown of one brand's static ads was the same: clarity and believability beat production value.</div>
+</section>
+
+<section id="lab" class="fade">
+  <div class="num"><b>05</b><span class="eyebrow">The AI Lab</span></div>
+  <h2>What our operators built with AI this month</h2>
+  <p>Our marketers work from a custom AI toolkit that represents more than 3,000 hours and $1M of development. The mastermind is where they extend it. A few builds from the last two weeks:</p>
+  <div class="grid2">
+    <div class="card fix"><span class="tag">Video</span><h4>A full sales video edited with AI</h4><p>Max edited our new 10-minute VSL entirely with Claude, then turned it into six shorter ad versions with different angles the next day. Once the style was locked in, each new cut went faster.</p></div>
+    <div class="card fix"><span class="tag">Automation</span><h4>Winners that multiply themselves</h4><p>One Unicorn's system flags a winning ad by its KPIs, then rebuilds it in the formats it's missing: image to video, video to carousel. A human approves every output before launch.</p></div>
+    <div class="card fix"><span class="tag">Speed</span><h4>Concept to creative in five minutes</h4><p>Ahead of a major game launch, one operator generated a themed proof of concept in about five minutes and lined up tests across snacks, supplements and jewelry.</p></div>
+    <div class="card fix"><span class="tag">Recognition</span><h4>Meta asked one of our Unicorns for advice</h4><p>A member of Meta's API team spent an hour interviewing one of our operators about the account health checks and campaign builders he created, and what Ads Manager should learn from them.</p></div>
+  </div>
+  <h3>Max's three rules for editing video with AI</h3>
+  <p><b>1. Point to the file, don't upload it.</b> For large video files, give the AI the file path so it works on your machine.<br>
+  <b>2. Newest isn't always best.</b> Test a new model on your own work before moving everything over. Pick the model for the job.<br>
+  <b>3. Call out anything that looks fake.</b> Generic screens and stock-looking mockups are where AI edits give themselves away.</p>
+  <p class="src">Source: <a href="https://www.instagram.com/maxfinn/">Max Finn on Instagram</a></p>
+</section>
+
+<section id="max" class="fade">
+  <div class="num"><b>06</b><span class="eyebrow">From Max's Desk</span></div>
+  <h2>Three old ads that would still beat most of what's running today</h2>
+  <p>Max has been digging through advertising history for lessons that hold up. Three from this month, each with a move you can make this week.</p>
+  <a class="card video" href="https://www.instagram.com/reel/Df3qWNhgS8P/"><span class="playbtn"></span><span><b>Watch: the 1914 salt ad that outsells modern creative</b><small>Opens on Instagram for now. The embedded player goes here on the hosted page.</small></span></a>
+  <div class="card box">
+    <span class="tag">1914</span>
+    <h3 style="margin-top:8px">Morton Salt: show it doing the thing</h3>
+    <p>A girl in the rain with salt pouring freely behind her. The picture makes the claim, so the copy underneath needs about a dozen words. The famous slogan was roughly the fifth attempt.</p>
+    <p style="margin:0"><b>Your move:</b> Find one ad where you explain what the product does. Replace the explanation with footage of it happening.</p>
+  </div>
+  <div class="card box">
+    <span class="tag">2011</span>
+    <h3 style="margin-top:8px">Patagonia: when every inbox says the same thing, say something else</h3>
+    <p>On Black Friday, while every other brand shouted discounts, Patagonia ran an ad telling people not to buy its jacket. It was a considered position, not a stunt.</p>
+    <p style="margin:0"><b>Your move:</b> Before you send the same 40% off email as everyone else next week, ask what your brand could say that a competitor couldn't.</p>
+  </div>
+  <div class="card box">
+    <span class="tag">1950s</span>
+    <h3 style="margin-top:8px">Bubble Wrap: try a different buyer before you rebuild the product</h3>
+    <p>It began as textured wallpaper and didn't sell. The product never changed. The buyer did.</p>
+    <p style="margin:0"><b>Your move:</b> Take your best ad and write the first line three ways for three different buyers. Same product, same offer. Let the spend tell you which one is the market.</p>
+  </div>
+  <p class="src">Source: <a href="https://www.instagram.com/maxfinn/">Max Finn on Instagram</a></p>
+</section>
+
+<section id="playbooks" class="fade">
+  <div class="num"><b>07</b><span class="eyebrow">Playbooks</span></div>
+  <h2>Four guides worth your time, and one number to know before Black Friday</h2>
+  <div class="grid2">
+    <a class="card post" href="https://www.unicornmarketers.com/blog/how-to-hire-a-meta-ads-expert"><span class="tag">Hiring</span><h4>Hire for the three jobs Meta can't automate</h4><p>Targeting is automated now. Hire for new creative concepts every week, the right conversion event, and the landing page.</p><em>Read the guide</em></a>
+    <a class="card post" href="https://www.unicornmarketers.com/blog/google-ads-for-subscription-supplement-brands"><span class="tag">Google</span><h4>Stop bidding to the first order</h4><p>Subscription brands that optimize to first-order ROAS teach Google to find one-time buyers. Five steps to bid on subscriber value instead.</p><em>Read the guide</em></a>
+    <a class="card post" href="https://www.unicornmarketers.com/blog/how-to-hand-over-an-ad-account"><span class="tag">Operations</span><h4>The one-question handover test</h4><p>Can the new person log in, see full history and launch a campaign without calling your old agency? If not, don't cut access yet.</p><em>Read the guide</em></a>
+    <a class="card post" href="https://www.unicornmarketers.com/blog/when-should-you-switch-ad-agencies"><span class="tag a">Timely</span><h4>The calendar sets the price of the switch</h4><p>Unhappy with your agency this week? Hold through peak season, prepare the handoff now, and switch when it ends.</p><em>Read the guide</em></a>
+  </div>
+  <div class="card tool" style="margin-top:18px">
+    <h4>Your maximum CPA, in ten seconds</h4>
+    <p class="hint">From our supplement playbook: judge every new customer against first-order math. Repeat purchases are upside, not permission to overpay.</p>
+    <div class="calc" id="calc">
+      <div><label for="c1">First-order revenue ($)</label><input id="c1" type="number" inputmode="decimal" min="0" value="45"></div>
+      <div><label for="c2">Product cost ($)</label><input id="c2" type="number" inputmode="decimal" min="0" value="10"></div>
+      <div><label for="c3">Shipping ($)</label><input id="c3" type="number" inputmode="decimal" min="0" value="5"></div>
+      <div><label for="c4">Fees and discounts ($)</label><input id="c4" type="number" inputmode="decimal" min="0" value="2"></div>
+      <div class="out"><span id="calcnote">The most you can pay to acquire a customer and break even on the first order.</span><b id="cpa">$28</b></div>
+    </div>
+  </div>
+  <p class="src">Related reading: <a href="https://www.unicornmarketers.com/blog/meta-ads-for-supplement-brands">How to run Meta ads for a supplement brand</a> · <a href="https://www.unicornmarketers.com/blog">All posts</a></p>
+</section>
+
+<section id="challenge" class="fade">
+  <div class="num"><b>08</b><span class="eyebrow">The Challenge</span></div>
+  <h2>Five real situations. Would you make the same call as the room?</h2>
+  <p>Each of these came up in the mastermind in the last three weeks. Pick what you would do, then see what the top 1% said.</p>
+  <div class="card quiz" id="quiz" aria-live="polite"></div>
+</section>
+
+</main>
+
+<aside class="rail">
+  <nav class="card toc" id="toc" aria-label="In this issue">
+    <h4>In this issue</h4>
+    <a href="#signal"><b>01</b>The Signal: winners are burning out</a>
+    <a href="#watch"><b>02</b>Platform Watch</a>
+    <a href="#ask"><b>03</b>Ask the Mastermind</a>
+    <a href="#wins"><b>04</b>Wins from the Field</a>
+    <a href="#lab"><b>05</b>The AI Lab</a>
+    <a href="#max"><b>06</b>From Max's Desk</a>
+    <a href="#playbooks"><b>07</b>Playbooks + CPA calculator</a>
+    <a href="#challenge"><b>08</b>The 5-question challenge</a>
+  </nav>
+  <div class="card side">
+    <h4>Short on time?</h4>
+    <p>Five real situations from the room. See if you would make the same call as the top 1%.</p>
+    <a href="#challenge">Take the challenge</a>
+  </div>
+</aside>
+</div>
+
+<div class="close">
+  <div class="eyebrow" style="color:var(--sky)">One operator. A room full of experts behind them.</div>
+  <h2 style="margin-top:12px">Everything above came from two weeks inside one Slack channel</h2>
+  <p>Clients matched with a Unicorn Marketer see an average 27% ROAS lift in the first 90 days. We think the room behind them has a lot to do with it.</p>
+  <a class="btn lg" href="https://www.unicornmarketers.com/">Apply to find your Unicorn</a>
+  <small>Ten questions, then a short call with Jeremy. Next issue: what happened to the roofing account.</small>
+</div>
+<footer>Look at you, scrolling champion. © 2026 Unicorn Marketers. Marketer and client names are withheld by design.</footer>
+
+<script>
+(function(){
+  var $=function(s,r){return (r||document).querySelector(s)}, $$=function(s,r){return [].slice.call((r||document).querySelectorAll(s))};
+
+  // reading progress
+  var bar=$('#progress');
+  function prog(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop||document.body.scrollTop)/max*100:0)+'%'}
+  addEventListener('scroll',prog,{passive:true});prog();
+
+  // fade in + toc highlight
+  var links=$$('#toc a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in')}})},{threshold:.08});
+    $$('.fade').forEach(function(el){io.observe(el)});
+    var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-30% 0px -60% 0px'});
+    $$('main section[id]').forEach(function(s){spy.observe(s)});
+  } else { $$('.fade').forEach(function(el){el.classList.add('in')}) }
+
+  // concept checker
+  var v=$('#verdict');
+  $$('#chips .chip').forEach(function(c){c.addEventListener('click',function(){
+    c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')==='true'?'false':'true');
+    var on=$$('#chips .chip[aria-pressed=true]');
+    var real=on.filter(function(x){return x.dataset.k==='1'}).length;
+    if(!on.length){v.className='verdict';v.innerHTML='<b>Tap what changed</b>Meta judges your ads by how different they are, not how many you have.'}
+    else if(real===0){v.className='verdict no';v.innerHTML="<b>That's an iteration, not a concept.</b>A new headline or color on a past winner gives Meta nothing new to find buyers with. It will fatigue on the same schedule as the original."}
+    else if(real===1){v.className='verdict yes';v.innerHTML='<b>New concept.</b>One real change is enough to count. Our operators aim to ship new concepts like this every week.'}
+    else{v.className='verdict yes';v.innerHTML='<b>New concept, and a bold one.</b>'+real+' things changed at once. Great for reach. If it wins, test each change on its own so you know which one did the work.'}
+  })});
+
+  // accordion
+  $$('#watchlist .w button').forEach(function(b){b.addEventListener('click',function(){
+    var w=b.parentNode,open=w.classList.toggle('open');b.setAttribute('aria-expanded',open)})});
+
+  // thread playback
+  var replies=$$('#thread .reply'),play=$('#play'),timers=[];
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function run(){
+    timers.forEach(clearTimeout);timers=[];
+    replies.forEach(function(r){r.classList.remove('show')});
+    play.textContent='Playing...';play.disabled=true;
+    replies.forEach(function(r,i){timers.push(setTimeout(function(){r.classList.add('show');if(i===replies.length-1){play.textContent='Replay';play.disabled=false}},reduce?0:700*(i+1)))});
+  }
+  play.addEventListener('click',run);
+  if('IntersectionObserver' in window){var once=new IntersectionObserver(function(es){if(es[0].isIntersecting){once.disconnect();run()}},{threshold:.35});once.observe($('#thread'))}
+  else{replies.forEach(function(r){r.classList.add('show')});play.textContent='Replay'}
+
+  // calculator
+  var ids=['c1','c2','c3','c4'].map(function(i){return $('#'+i)});
+  function calc(){
+    var n=ids.map(function(i){var x=parseFloat(i.value);return isFinite(x)&&x>0?x:0});
+    var r=n[0]-n[1]-n[2]-n[3];
+    $('#cpa').textContent=(r<0?'-$':'$')+Math.abs(r).toFixed(r%1?2:0);
+    $('#calcnote').textContent=r<=0?'There is no room to buy a customer on the first order. Fix margin or offer before you spend on ads.':'The most you can pay to acquire a customer and break even on the first order.';
+  }
+  ids.forEach(function(i){i.addEventListener('input',calc)});calc();
+
+  // challenge
+  var Q=[
+   {c:'Meta lead gen',q:'Every ad on your lead form gets rejected overnight, including exact copies of ads that are live and approved. What do you change?',o:['Rewrite the ad copy and resubmit','Request another review','Edit the questions on the form'],a:2,w:'Two Unicorns traced it to the form. Location questions like zip code or "which city do you live in" are now common triggers. Removing the city question got the ads approved the same day.'},
+   {c:'Meta reporting',q:'Click-through rate jumps this week. Sales stay flat. What is your first move?',o:['Scale the budget while CTR is hot','Break results down by placement','Rework the offer'],a:1,w:'Several operators saw Audience Network traffic surge across accounts. It inflates CTR and does not convert. Check placements before you celebrate.'},
+   {c:'Google Search',q:'A new search campaign for a roofer has 57 clicks and zero leads. It is bidding to maximize clicks. What do you do first?',o:['Raise the daily budget','Rebuild the landing page','Bid for conversions, exact match on buyer terms'],a:2,w:'Only about 2 of the visible clicks were real buyers. The room said stop bidding for clicks, give conversion bidding three to five days, and go exact match on high-intent searches.'},
+   {c:'Ecommerce',q:'A $110 skincare serum is stuck under 0.5x ROAS on Meta. Where do you look first?',o:['Launch more ad creative','The product page and the target itself','Add a discount code'],a:1,w:'The teardown found a product page that did not justify the price. The room said to rebuild it to premium-brand standard, reset the target around lifetime value and a realistic CPA, and test gift sets.'},
+   {c:'Home services',q:'Leads are coming in at a fair cost and they look qualified. Revenue is not following. What is the likely fix?',o:['Tighten the targeting','Look at who is closing the leads','Shorten the lead form'],a:1,w:'On one HVAC account the answer was outside the ad account. The client brought in stronger salespeople, close rates rose, and the account reached 9.82x ROAS.'}
+  ];
+  var quiz=$('#quiz'),qi=0,score=0,marks=[];
+  function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+  function dots(){return '<div class="dots">'+Q.map(function(_,i){return '<i class="'+(marks[i]||(i===qi?'c':''))+'"></i>'}).join('')+'</div>'}
+  function show(){
+    var d=Q[qi];
+    quiz.innerHTML='<div class="qtop">'+dots()+'<span class="qscore">'+score+' of '+Q.length+'</span></div><div class="qctx">Situation '+(qi+1)+' · '+d.c+'</div><h4>'+esc(d.q)+'</h4>'+d.o.map(function(t,i){return '<button class="opt" data-i="'+i+'"><span>'+'ABC'[i]+'</span>'+esc(t)+'</button>'}).join('')+'<div id="rev"></div>';
+    $$('.opt',quiz).forEach(function(b){b.addEventListener('click',function(){pick(+b.dataset.i)})});
+  }
+  function pick(i){
+    var d=Q[qi],ok=i===d.a;if(ok)score++;marks[qi]=ok?'r':'x';
+    $$('.opt',quiz).forEach(function(b,k){b.disabled=true;if(k===d.a)b.classList.add('right');else if(k===i)b.classList.add('wrong')});
+    $('.dots',quiz).outerHTML=dots();$('.qscore',quiz).textContent=score+' of '+Q.length;
+    $('#rev').innerHTML='<div class="reveal"><b>'+(ok?'Same call as the room.':'The room went another way.')+'</b>'+esc(d.w)+'</div><button class="btn" id="next">'+(qi<Q.length-1?'Next situation':'See my score')+'</button>';
+    var n=$('#next');n.addEventListener('click',function(){qi++;qi<Q.length?show():done()});n.focus();
+  }
+  function done(){
+    var m=score===5?['You would hold your own in the room.','Five for five. These calls took experienced operators a full thread to settle.']:score>=3?['Sharp instincts.','You matched the room on most of these. The misses are the kind a second expert opinion catches.']:['These are harder than they look.','Each one stumped an experienced operator first, which is why it was brought to the room.'];
+    quiz.innerHTML='<div class="final"><div class="big">'+score+'/5</div><h4>'+m[0]+'</h4><p>'+m[1]+'</p><button class="btn" id="again">Try again</button></div>';
+    $('#again').addEventListener('click',function(){qi=0;score=0;marks=[];show()});
+  }
+  show();
+})();
+</script>
+</body>
+</html>
