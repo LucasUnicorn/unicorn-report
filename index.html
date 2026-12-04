@@ -121,7 +121,7 @@ h3{font-size:19px;font-weight:800;margin:22px 0 8px}
 .av{width:36px;height:36px;border-radius:10px;background:var(--navy);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;flex:none}
 .av.b{background:var(--blue)}.av.c{background:var(--cyan)}.av.s{background:var(--steel)}
 .bub{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:14.5px;line-height:1.5;flex:1}
-.bub .who{font-weight:800;font-size:13px;display:flex;gap:8px;align-items:baseline;margin-bottom:3px}
+.bub .who{font-weight:800;font-size:13px;display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;margin-bottom:3px}
 .bub .who span{font-weight:600;color:var(--steel);font-size:12px}
 .reply{opacity:0;transform:translateY(8px);transition:opacity .45s,transform .45s}
 .reply.show{opacity:1;transform:none}
@@ -162,6 +162,7 @@ h3{font-size:19px;font-weight:800;margin:22px 0 8px}
 /* challenge */
 .quiz{padding:24px;background:linear-gradient(180deg,var(--ice),#fff)}
 .qtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.quiz.has-roi .qtop{padding-right:78px}
 .dots{display:flex;gap:6px}
 .dots i{width:28px;height:6px;border-radius:3px;background:var(--line)}
 .dots i.r{background:#2aa56b}.dots i.x{background:#e08a4a}.dots i.c{background:var(--blue)}
@@ -186,6 +187,68 @@ h3{font-size:19px;font-weight:800;margin:22px 0 8px}
 .side h4{margin:0 0 4px;font-size:16px;font-weight:900}
 .side p{font-size:13px;color:var(--muted);margin-bottom:10px;line-height:1.45}
 .side a{font-weight:800;font-size:14px}
+
+.nw{white-space:nowrap}
+.has-roi{position:relative}
+.roi-head{position:absolute;top:-34px;right:14px;width:72px;height:auto;pointer-events:none}
+.shot{margin:18px 0}
+.shot img{display:block;width:100%;height:auto;border-radius:var(--r-card);border:1px solid var(--line);box-shadow:var(--shadow-soft)}
+.shot figcaption{font-size:12.5px;color:var(--steel);font-weight:600;margin-top:8px}
+.chart{padding:20px 22px;margin-top:14px}
+.chart-h{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:12px}
+.chart-h h4{margin:8px 0 0;font-size:19px;font-weight:900;line-height:1.2}
+.chart-h img{width:74px;height:auto;margin:-40px 0 -6px}
+.bar-row{display:grid;grid-template-columns:minmax(0,210px) 1fr 40px;gap:12px;align-items:center;margin-bottom:8px;font-size:13.5px;color:var(--muted);font-weight:600;line-height:1.3}
+.bar{height:16px;background:var(--ice-2);border-radius:8px;overflow:hidden}
+.bar i{display:block;height:100%;min-width:6px;border-radius:8px;background:var(--steel)}
+.bar i.hot{background:var(--blue)}
+.bar-row b{font-size:15px;color:var(--navy);font-weight:900;text-align:right}
+.chart-note{font-size:14px;color:var(--muted);margin:12px 0 0}
+.clip-slot{display:flex;gap:16px;align-items:center;padding:18px 20px;margin-top:14px;border:2px dashed var(--line);border-radius:var(--r-card);background:var(--off)}
+.clip-slot b{display:block;font-size:16px;font-weight:800}
+.clip-slot small{color:var(--steel);font-size:13px}
+.clip-slot .playbtn{opacity:.45;box-shadow:none}
+.reel{display:grid;grid-template-columns:300px 1fr;gap:22px;align-items:center;margin:18px 0}
+.reel-frame{background:var(--navy);border-radius:var(--r-card);padding:8px 8px 10px;text-align:center;box-shadow:var(--shadow-lift)}
+.reel-frame iframe{display:block;width:100%;height:520px;border:0;border-radius:10px;background:#0f131a}
+.reel-frame a{display:inline-block;margin-top:8px;color:#cfe9f7;font-size:13px;font-weight:700}
+.lesson svg{display:block;width:120px;height:70px;margin-bottom:10px}
+.grid2.three{grid-template-columns:repeat(3,1fr)}
+.links{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--ice-2)}
+.links li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 2px;border-bottom:1px solid var(--ice-2)}
+.links a{font-weight:800;font-size:16px;text-decoration:none;color:var(--navy)}
+.links a:hover{color:var(--blue-dk);text-decoration:underline}
+.links span{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--steel);flex:none}
+.split{grid-column:1/-1;display:flex;height:14px;border-radius:7px;overflow:hidden;background:var(--ice-2)}
+.split i{display:block;height:100%;transition:width .25s}
+.s-cost,.k-cost{background:var(--steel)}.s-cpa,.k-cpa{background:var(--blue)}
+.split-key{grid-column:1/-1;display:flex;gap:16px;font-size:12.5px;font-weight:700;color:var(--muted);margin-top:-4px}
+.split-key i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.sub{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center;padding:24px 26px;background:linear-gradient(180deg,var(--ice),#fff)}
+.sub>img{width:150px;height:auto}
+.sub p{color:var(--muted);margin-bottom:12px}
+.sub form{display:flex;gap:8px;flex-wrap:wrap}
+.sub input{flex:1 1 220px;font:inherit;font-size:16px;font-weight:600;padding:11px 14px;border:1.5px solid var(--line);border-radius:var(--r-btn);color:var(--navy);background:#fff}
+.sub input:focus{outline:3px solid var(--sky);border-color:var(--blue)}
+.submsg{font-size:14px;font-weight:700;margin-top:10px;min-height:20px;color:var(--muted)}
+.submsg.err{color:#b4551a}.submsg.ok{color:#17754a}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mcta{display:none}
+@media (max-width:760px){
+  .mcta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--navy);color:#fff;font-size:14px;font-weight:700;line-height:1.25;box-shadow:0 -8px 24px -8px rgba(25,30,40,.35);transition:transform .25s}
+  .mcta.off{transform:translateY(110%)}
+  .mcta .btn{flex:none;padding:10px 20px}
+  footer{padding-bottom:84px}
+  .reel{grid-template-columns:1fr}
+  .reel-frame{max-width:320px;margin:0 auto}
+  .grid2.three{grid-template-columns:1fr}
+  .sub{grid-template-columns:1fr;text-align:center}
+  .sub>img{width:110px;margin:0 auto}
+  .sub form{justify-content:center}
+  .bar-row{grid-template-columns:1fr 34px;gap:4px 10px}
+  .bar-row span{grid-column:1/-1}
+  .roi-head{width:58px;top:-28px}
+}
 
 /* closing */
 .close{background:
@@ -214,7 +277,7 @@ footer{text-align:center;font-size:12.5px;color:var(--steel);padding:22px 20px 3
 </head>
 <body>
 <div class="progress" id="progress"></div>
-<div class="preview-bar">V1 preview for internal review - not yet public</div>
+<div class="preview-bar">Draft for internal review - not yet public</div>
 
 <header class="hero">
   <div class="wrap">
@@ -231,7 +294,7 @@ footer{text-align:center;font-size:12.5px;color:var(--steel);padding:22px 20px 3
         <div class="pill"><i></i>Platform changes before they hit your CPA</div>
         <div class="pill"><i></i>Playbooks you can run this week</div>
       </div>
-      <a class="jump" href="#challenge">Think you know paid ads? Take the 5-question challenge</a>
+      <a class="jump" href="#challenge">Think you know paid ads? Take the <span class="nw">5-question</span> challenge</a>
     </div>
   </div>
 </header>
@@ -255,12 +318,12 @@ footer{text-align:center;font-size:12.5px;color:var(--steel);padding:22px 20px 3
   <div class="grid2">
     <div class="card fix"><span class="tag">Fix 1</span><h4>Name the buyer in the first line</h4><p>Keep the winning video. Rewrite the hook and copy to call out exactly who it's for. Vague ads now collect vague traffic.</p></div>
     <div class="card fix"><span class="tag">Fix 2</span><h4>Recut the winners</h4><p>One operator had AI catalog his best videos, then spliced the strongest scenes into new sequences. Same proven footage, new ad as far as Meta is concerned.</p></div>
-    <div class="card fix"><span class="tag">Fix 3</span><h4>Track reach per dollar</h4><p>Add a custom column: reach divided by spend. When it drops, your ads are circling the same pocket of people, and fatigue follows. A single-interest ad set running beside your broad one can pull purchases from outside that pocket.</p></div>
+    <div class="card fix"><span class="tag">Fix 3</span><h4>Fill the angles Meta says are missing</h4><p>Meta now shows a creative diversity readout inside the ad builder, with the angles it thinks your ad set lacks. Our operators are using it as a brief: one new ad for each gap, tested against a single upload.</p></div>
     <div class="card fix"><span class="tag">Fix 4</span><h4>Turn organic formats into ads</h4><p>Formats already winning in the feed organically are being rebuilt as paid ads to widen the mix. Early results are positive.</p></div>
   </div>
-  <p>One more thing spotted this morning: Meta has started showing a creative diversity readout inside the ad builder, with the angles it thinks your set is missing. Our operators are already planning a split test of "fill every angle Meta suggests" against a single upload.</p>
 
-  <div class="card tool">
+  <div class="card tool has-roi">
+    <img class="roi-head" src="https://um-vsl-lander-concepts.vercel.app/um-landing/vsl-landers/concepts/founder-letter/assets/roascoe/roascoe-cardigan-thinking-HEAD.webp" alt="" loading="lazy">
     <h4>Is it a new concept, or a new coat of paint?</h4>
     <p class="hint">Think of the last "new" ad your team launched. Compared with your current winner, tap what changed.</p>
     <div class="chips" id="chips">
@@ -307,6 +370,7 @@ footer{text-align:center;font-size:12.5px;color:var(--steel);padding:22px 20px 3
   <div class="num"><b>03</b><span class="eyebrow">Ask the Mastermind</span></div>
   <h2>"Meta is crushing it. Google has spent $540 for zero leads."</h2>
   <p>This is what the room looks like when one operator gets stuck. A Unicorn running ads for a residential roofing contractor posted this at 6:41 PM on a Monday. Watch how fast the answers came.</p>
+  <figure class="shot"><img src="https://um-vsl-lander-concepts.vercel.app/um-landing/vsl-landers/concepts/founder-letter/assets/people/unicorn-mastermind-call-names-masked.jpg" alt="A live Unicorn mastermind call with participant names masked" loading="lazy"><figcaption>A live mastermind call. Two of these run every week. Names masked.</figcaption></figure>
   <div class="card thread" id="thread">
     <div class="msg"><div class="av">UM</div><div class="bub"><div class="who">Unicorn Marketer <span>Home services · 6:41 PM</span></div>Roofing client, $25K to $30K jobs. Meta is producing leads at about $100. Google Search is two weeks old: 57 clicks, zero leads. The same form that converts on Meta isn't converting from search. Gut check?</div></div>
     <div class="msg reply"><div class="av b">G1</div><div class="bub"><div class="who">Unicorn · Google specialist <span>6:43 PM</span></div>Don't bid for clicks. Switch to maximizing conversions and give it three to five days before judging delivery.</div></div>
@@ -321,7 +385,15 @@ footer{text-align:center;font-size:12.5px;color:var(--steel);padding:22px 20px 3
     <div class="stat"><b>20</b><span>replies in about 24 hours</span></div>
     <div class="stat"><b>4</b><span>specialists weighed in</span></div>
   </div>
-  <p style="margin-top:16px">The changes are in flight now. We'll report what happened in the next issue. The point for you: <span class="hl">your account is never one person's best guess.</span></p>
+  <div class="card chart">
+    <div class="chart-h"><div><span class="tag">The diagnosis</span><h4>57 paid clicks. About 2 real buyers.</h4></div><img src="https://um-vsl-lander-concepts.vercel.app/um-landing/vsl-landers/concepts/founder-letter/assets/roascoe/roascoe-glasses-tablet-chart.webp" alt="" loading="lazy"></div>
+    <div class="bar-row"><span>Clicks paid for</span><div class="bar"><i style="width:100%"></i></div><b>57</b></div>
+    <div class="bar-row"><span>Clicks where Google showed the search</span><div class="bar"><i style="width:31.6%"></i></div><b>~18</b></div>
+    <div class="bar-row"><span>Clear buyers among those</span><div class="bar"><i class="hot" style="width:3.5%"></i></div><b>~2</b></div>
+    <p class="chart-note">The budget was winning research and DIY searches and losing the ones that end in a signed job. That is what the room spotted in under 20 minutes.</p>
+  </div>
+  <div class="clip-slot"><span class="playbtn"></span><span><b>Mastermind call clip goes here</b><small>Draft placeholder: a 60 to 90 second moment from a live call, added once the clip is cut and approved.</small></span></div>
+  <p style="margin-top:16px">The changes are in flight now. The point for you: <span class="hl">your account is never one person's best guess.</span></p>
 </section>
 
 <section id="wins" class="fade">
@@ -336,77 +408,81 @@ footer{text-align:center;font-size:12.5px;color:var(--steel);padding:22px 20px 3
   <div class="quote">The pattern across the HVAC account, the bundle ad and a teardown of one brand's static ads was the same: clarity and believability beat production value.</div>
 </section>
 
-<section id="lab" class="fade">
-  <div class="num"><b>05</b><span class="eyebrow">The AI Lab</span></div>
-  <h2>What our operators built with AI this month</h2>
-  <p>Our marketers work from a custom AI toolkit that represents more than 3,000 hours and $1M of development. The mastermind is where they extend it. A few builds from the last month:</p>
-  <div class="grid2">
-    <div class="card fix"><span class="tag">Video</span><h4>A full sales video edited with AI</h4><p>Max edited our new 10-minute VSL entirely with Claude, then turned it into six shorter ad versions with different angles the next day. Once the style was locked in, each new cut went faster.</p></div>
-    <div class="card fix"><span class="tag">Automation</span><h4>Winners that multiply themselves</h4><p>One Unicorn's system flags a winning ad by its KPIs, then rebuilds it in the formats it's missing: image to video, video to carousel. A human approves every output before launch.</p></div>
-    <div class="card fix"><span class="tag">Speed</span><h4>Concept to creative in five minutes</h4><p>Ahead of a major game launch, one operator generated a themed proof of concept in about five minutes and lined up tests across snacks, supplements and jewelry.</p></div>
-    <div class="card fix"><span class="tag">Recognition</span><h4>Meta asked one of our Unicorns for advice</h4><p>A member of Meta's API team spent an hour interviewing one of our operators about the account health checks and campaign builders he created, and what Ads Manager should learn from them.</p></div>
+<section id="desk" class="fade">
+  <div class="num"><b>05</b><span class="eyebrow">Max's Desk + The AI Lab</span></div>
+  <h2>A 1914 salt ad, and what the room built with AI this month</h2>
+  <p>Two things our co-founder Max Finn spent the month on: old ads that would still beat most of what runs today, and new tools that did not exist a year ago.</p>
+  <div class="reel">
+    <div class="reel-frame"><iframe src="https://www.instagram.com/reel/Df3qWNhgS8P/embed" title="Max Finn on the 1914 Morton Salt ad" loading="lazy" allowfullscreen scrolling="no"></iframe><a href="https://www.instagram.com/reel/Df3qWNhgS8P/">Watch on Instagram</a></div>
+    <div>
+      <span class="tag">1914</span>
+      <h3 style="margin-top:8px">Morton Salt: show it doing the thing</h3>
+      <p>A girl in the rain with salt pouring freely behind her. The picture makes the claim, so the copy underneath needs about a dozen words. The famous slogan was roughly the fifth attempt.</p>
+      <p><b>Your move:</b> Find one ad where you explain what the product does. Replace the explanation with footage of it happening.</p>
+    </div>
   </div>
-  <h3>Max's three rules for editing video with AI</h3>
-  <p><b>1. Point to the file, don't upload it.</b> For large video files, give the AI the file path so it works on your machine.<br>
-  <b>2. Newest isn't always best.</b> Test a new model on your own work before moving everything over. Pick the model for the job.<br>
-  <b>3. Call out anything that looks fake.</b> Generic screens and stock-looking mockups are where AI edits give themselves away.</p>
+  <div class="grid2">
+    <div class="card fix lesson"><svg viewBox="0 0 120 70" aria-hidden="true"><rect x="8" y="14" width="60" height="42" rx="6" fill="#e8f6ff" stroke="#cae8f2"/><text x="38" y="41" text-anchor="middle" font-size="13" font-weight="900" fill="#546787">50% OFF</text><line x1="14" y1="50" x2="62" y2="20" stroke="#2483c4" stroke-width="4" stroke-linecap="round"/><path d="M82 22l12-6 12 6 6 14-8 3v17H84V39l-8-3z" fill="#2483c4"/><path d="M94 16v40" stroke="#fff" stroke-width="2"/></svg><span class="tag">2011</span><h4>Patagonia: say what nobody else will</h4><p>While every brand shouted discounts, Patagonia ran an ad telling people not to buy its jacket. <b>Your move:</b> before your next promotional email, ask what you could say that a competitor could not.</p></div>
+    <div class="card fix lesson"><svg viewBox="0 0 120 70" aria-hidden="true"><rect x="6" y="8" width="108" height="54" rx="8" fill="#e8f6ff" stroke="#cae8f2"/><g fill="#abe5fa" stroke="#2483c4" stroke-width="1.5"><circle cx="22" cy="24" r="7"/><circle cx="42" cy="24" r="7"/><circle cx="62" cy="24" r="7"/><circle cx="82" cy="24" r="7"/><circle cx="102" cy="24" r="7"/><circle cx="22" cy="46" r="7"/><circle cx="62" cy="46" r="7"/><circle cx="82" cy="46" r="7"/><circle cx="102" cy="46" r="7"/></g><circle cx="42" cy="46" r="7" fill="none" stroke="#2483c4" stroke-width="1.5" stroke-dasharray="3 3"/></svg><span class="tag">1950s</span><h4>Bubble Wrap: change the buyer first</h4><p>It began as textured wallpaper and did not sell. The product never changed. The buyer did. <b>Your move:</b> write your best ad's first line three ways for three buyers and let the spend pick the market.</p></div>
+  </div>
+  <h3>Built with AI in the last month</h3>
+  <div class="grid2 three">
+    <div class="card fix"><span class="tag">Video</span><h4>A full sales video, edited with AI</h4><p>Max edited our new 10-minute VSL entirely with Claude, then cut six shorter ad versions the next day.</p></div>
+    <div class="card fix"><span class="tag">Automation</span><h4>Winners that multiply themselves</h4><p>One Unicorn's system flags a winning ad by its KPIs and rebuilds it in the formats it is missing. A human approves every output.</p></div>
+    <div class="card fix"><span class="tag">Recognition</span><h4>Meta asked a Unicorn for advice</h4><p>Meta's API team spent an hour interviewing one of our operators about the tools he built on top of Ads Manager.</p></div>
+  </div>
+  <div class="quote"><b>Max's rules for editing video with AI:</b> point the AI to the file instead of uploading it, test a new model on your own work before switching, and call out anything that looks fake.</div>
   <p class="src">Source: <a href="https://www.instagram.com/maxfinn/">Max Finn on Instagram</a></p>
 </section>
 
-<section id="max" class="fade">
-  <div class="num"><b>06</b><span class="eyebrow">From Max's Desk</span></div>
-  <h2>Three old ads that would still beat most of what's running today</h2>
-  <p>Max has been digging through advertising history for lessons that hold up. Three from the last month, each with a move you can make this week.</p>
-  <a class="card video" href="https://www.instagram.com/reel/Df3qWNhgS8P/"><span class="playbtn"></span><span><b>Watch: the 1914 salt ad that outsells modern creative</b><small>Opens on Instagram for now. The embedded player goes here on the hosted page.</small></span></a>
-  <div class="card box">
-    <span class="tag">1914</span>
-    <h3 style="margin-top:8px">Morton Salt: show it doing the thing</h3>
-    <p>A girl in the rain with salt pouring freely behind her. The picture makes the claim, so the copy underneath needs about a dozen words. The famous slogan was roughly the fifth attempt.</p>
-    <p style="margin:0"><b>Your move:</b> Find one ad where you explain what the product does. Replace the explanation with footage of it happening.</p>
-  </div>
-  <div class="card box">
-    <span class="tag">2011</span>
-    <h3 style="margin-top:8px">Patagonia: when every inbox says the same thing, say something else</h3>
-    <p>On Black Friday, while every other brand shouted discounts, Patagonia ran an ad telling people not to buy its jacket. It was a considered position, not a stunt.</p>
-    <p style="margin:0"><b>Your move:</b> Before your next promotional email goes out, ask what your brand could say that a competitor couldn't.</p>
-  </div>
-  <div class="card box">
-    <span class="tag">1950s</span>
-    <h3 style="margin-top:8px">Bubble Wrap: try a different buyer before you rebuild the product</h3>
-    <p>It began as textured wallpaper and didn't sell. The product never changed. The buyer did.</p>
-    <p style="margin:0"><b>Your move:</b> Take your best ad and write the first line three ways for three different buyers. Same product, same offer. Let the spend tell you which one is the market.</p>
-  </div>
-  <p class="src">Source: <a href="https://www.instagram.com/maxfinn/">Max Finn on Instagram</a></p>
+
+
+<section id="challenge" class="fade">
+  <div class="num"><b>06</b><span class="eyebrow">The Challenge</span></div>
+  <h2>Five calls every brand running ads has to make. Would you match the room?</h2>
+  <p>Each of these came up in the mastermind in the last month. Pick what you would do, then see what the top 1% said.</p>
+  <div class="card quiz has-roi" id="quiz" aria-live="polite"></div>
 </section>
 
 <section id="playbooks" class="fade">
-  <div class="num"><b>07</b><span class="eyebrow">Playbooks</span></div>
-  <h2>Four guides worth your time, and one number every brand should know</h2>
-  <div class="grid2">
-    <a class="card post" href="https://www.unicornmarketers.com/blog/how-to-hire-a-meta-ads-expert"><span class="tag">Hiring</span><h4>Hire for the three jobs Meta can't automate</h4><p>Targeting is automated now. Hire for new creative concepts every week, the right conversion event, and the landing page.</p><em>Read the guide</em></a>
-    <a class="card post" href="https://www.unicornmarketers.com/blog/google-ads-for-subscription-supplement-brands"><span class="tag">Google</span><h4>Stop bidding to the first order</h4><p>Subscription brands that optimize to first-order ROAS teach Google to find one-time buyers. Five steps to bid on subscriber value instead.</p><em>Read the guide</em></a>
-    <a class="card post" href="https://www.unicornmarketers.com/blog/how-to-hand-over-an-ad-account"><span class="tag">Operations</span><h4>The one-question handover test</h4><p>Can the new person log in, see full history and launch a campaign without calling your old agency? If not, don't cut access yet.</p><em>Read the guide</em></a>
-    <a class="card post" href="https://www.unicornmarketers.com/blog/when-should-you-switch-ad-agencies"><span class="tag">Strategy</span><h4>The calendar sets the price of the switch</h4><p>Unhappy with your agency? Give it a full quarter and clear written feedback, then switch on a date you pick in advance, well before your next peak season.</p><em>Read the guide</em></a>
-  </div>
+  <span class="eyebrow">Keep reading</span>
+  <h2 style="font-size:24px;margin-top:8px">Four playbooks from the blog</h2>
+  <ul class="links">
+    <li><a href="https://www.unicornmarketers.com/blog/how-to-hire-a-meta-ads-expert">Hire for the three jobs Meta can't automate</a><span>Hiring</span></li>
+    <li><a href="https://www.unicornmarketers.com/blog/google-ads-for-subscription-supplement-brands">Stop bidding to the first order</a><span>Google</span></li>
+    <li><a href="https://www.unicornmarketers.com/blog/how-to-hand-over-an-ad-account">The one-question ad account handover test</a><span>Operations</span></li>
+    <li><a href="https://www.unicornmarketers.com/blog/when-should-you-switch-ad-agencies">When to switch ad partners, and when to wait</a><span>Strategy</span></li>
+  </ul>
   <div class="card tool" style="margin-top:18px">
-    <h4>Your maximum CPA, in ten seconds</h4>
-    <p class="hint">From our supplement playbook: judge every new customer against first-order math. Repeat purchases are upside, not permission to overpay.</p>
+    <h4>One number every brand should know: your maximum CPA</h4>
+    <p class="hint">Judge every new customer against first-order math. Repeat purchases are upside, not permission to overpay.</p>
     <div class="calc" id="calc">
       <div><label for="c1">First-order revenue ($)</label><input id="c1" type="number" inputmode="decimal" min="0" value="45"></div>
       <div><label for="c2">Product cost ($)</label><input id="c2" type="number" inputmode="decimal" min="0" value="10"></div>
       <div><label for="c3">Shipping ($)</label><input id="c3" type="number" inputmode="decimal" min="0" value="5"></div>
       <div><label for="c4">Fees and discounts ($)</label><input id="c4" type="number" inputmode="decimal" min="0" value="2"></div>
+      <div class="split" id="split" aria-hidden="true"><i class="s-cost"></i><i class="s-cpa"></i></div>
+      <div class="split-key"><span><i class="k-cost"></i>Costs</span><span><i class="k-cpa"></i>Room to buy a customer</span></div>
       <div class="out"><span id="calcnote">The most you can pay to acquire a customer and break even on the first order.</span><b id="cpa">$28</b></div>
     </div>
   </div>
-  <p class="src">Related reading: <a href="https://www.unicornmarketers.com/blog/meta-ads-for-supplement-brands">How to run Meta ads for a supplement brand</a> · <a href="https://www.unicornmarketers.com/blog">All posts</a></p>
 </section>
 
-<section id="challenge" class="fade">
-  <div class="num"><b>08</b><span class="eyebrow">The Challenge</span></div>
-  <h2>Five real situations. Would you make the same call as the room?</h2>
-  <p>Each of these came up in the mastermind in the last month. Pick what you would do, then see what the top 1% said.</p>
-  <div class="card quiz" id="quiz" aria-live="polite"></div>
+<section id="subscribe" class="fade">
+  <div class="card sub">
+    <img src="https://um-vsl-lander-concepts.vercel.app/um-landing/vsl-landers/concepts/founder-letter/assets/roascoe/roascoe-hoodie-laptop-under-arm.webp" alt="Roi, the Unicorn Marketers mascot" loading="lazy">
+    <div>
+      <span class="eyebrow">Monthly</span>
+      <h2 style="font-size:26px;margin:6px 0 8px">Get the next issue</h2>
+      <p>One email a month with the best of the room. No pitch, no filler.</p>
+      <form id="subform" novalidate>
+        <label class="vh" for="subemail">Email address</label>
+        <input id="subemail" type="email" autocomplete="email" placeholder="you@company.com" required>
+        <button class="btn" type="submit">Subscribe</button>
+      </form>
+      <div id="submsg" class="submsg" role="status"></div>
+    </div>
+  </div>
 </section>
 
 </main>
@@ -418,10 +494,9 @@ footer{text-align:center;font-size:12.5px;color:var(--steel);padding:22px 20px 3
     <a href="#watch"><b>02</b>Platform Watch</a>
     <a href="#ask"><b>03</b>Ask the Mastermind</a>
     <a href="#wins"><b>04</b>Wins from the Field</a>
-    <a href="#lab"><b>05</b>The AI Lab</a>
-    <a href="#max"><b>06</b>From Max's Desk</a>
-    <a href="#playbooks"><b>07</b>Playbooks + CPA calculator</a>
-    <a href="#challenge"><b>08</b>The 5-question challenge</a>
+    <a href="#desk"><b>05</b>Max's Desk + The AI Lab</a>
+    <a href="#challenge"><b>06</b>The 5-question challenge</a>
+    <a href="#subscribe"><b>+</b>Get the next issue</a>
   </nav>
   <div class="card side">
     <h4>Short on time?</h4>
@@ -431,13 +506,14 @@ footer{text-align:center;font-size:12.5px;color:var(--steel);padding:22px 20px 3
 </aside>
 </div>
 
-<div class="close">
+<div class="close" id="apply">
   <div class="eyebrow" style="color:var(--sky)">One operator. A room full of experts behind them.</div>
   <h2 style="margin-top:12px">Everything above came from one month inside one Slack channel</h2>
-  <p>Clients matched with a Unicorn Marketer see an average 27% ROAS lift in the first 90 days. We think the room behind them has a lot to do with it.</p>
+  <p>Every Unicorn Marketer works with that room behind them. If you want it working on your account, this is where to start.</p>
   <a class="btn lg" href="https://www.unicornmarketers.com/">Apply to find your Unicorn</a>
-  <small>Ten questions, then a short call with Jeremy. Next issue: what happened to the roofing account.</small>
+  <small>Ten questions, then a short call with Jeremy.</small>
 </div>
+<div class="mcta" id="mcta"><span>Want a top 1% operator on your ads?</span><a class="btn" href="https://www.unicornmarketers.com/">Apply</a></div>
 <footer>Look at you, scrolling champion. © 2026 Unicorn Marketers. Marketer and client names are withheld by design.</footer>
 
 <script>
@@ -499,18 +575,18 @@ footer{text-align:center;font-size:12.5px;color:var(--steel);padding:22px 20px 3
 
   // challenge
   var Q=[
-   {c:'Meta lead gen',q:'Every ad on your lead form gets rejected overnight, including exact copies of ads that are live and approved. What do you change?',o:['Rewrite the ad copy and resubmit','Request another review','Edit the questions on the form'],a:2,w:'Two Unicorns traced it to the form. Location questions like zip code or "which city do you live in" are now common triggers. Removing the city question got the ads approved the same day.'},
-   {c:'Meta reporting',q:'Click-through rate jumps this week. Sales stay flat. What is your first move?',o:['Scale the budget while CTR is hot','Break results down by placement','Rework the offer'],a:1,w:'Several operators saw Audience Network traffic surge across accounts. It inflates CTR and does not convert. Check placements before you celebrate.'},
-   {c:'Google Search',q:'A new search campaign for a roofer has 57 clicks and zero leads. It is bidding to maximize clicks. What do you do first?',o:['Raise the daily budget','Rebuild the landing page','Bid for conversions, exact match on buyer terms'],a:2,w:'Only about 2 of the visible clicks were real buyers. The room said stop bidding for clicks, give conversion bidding three to five days, and go exact match on high-intent searches.'},
-   {c:'Ecommerce',q:'A $110 skincare serum is stuck under 0.5x ROAS on Meta. Where do you look first?',o:['Launch more ad creative','The product page and the target itself','Add a discount code'],a:1,w:'The teardown found a product page that did not justify the price. The room said to rebuild it to premium-brand standard, reset the target around lifetime value and a realistic CPA, and test gift sets.'},
-   {c:'Home services',q:'Leads are coming in at a fair cost and they look qualified. Revenue is not following. What is the likely fix?',o:['Tighten the targeting','Look at who is closing the leads','Shorten the lead form'],a:1,w:'On one HVAC account the answer was outside the ad account. The client brought in stronger salespeople, close rates rose, and the account reached 9.82x ROAS.'}
+   {c:'Creative',q:'Your best ad ran profitably for a year. Now it has stopped working. What do you do?',o:['Pause it for a few weeks, then relaunch it','Keep it running and raise the budget','Brief new concepts aimed at new buyers'],a:2,w:'Across several accounts in the room, relaunched winners now work briefly or not at all. What is working: new concepts that name the buyer in the first line, recut footage and fresh formats.'},
+   {c:'Reporting',q:'Your weekly report shows click-through rate jumping. Sales are flat. What do you ask first?',o:['Can we scale while clicks are cheap?','Where are our ads actually showing?','Should we change the offer?'],a:1,w:'Several operators saw one low-quality placement surge across accounts. It inflates click-through rate and does not convert. Check where the ads ran before you celebrate.'},
+   {c:'Creative',q:'You have budget for one new ad this week. Which do you bet on?',o:['A polished, studio-quality brand video','A plain ad that states the offer clearly','Whichever one the team likes most'],a:1,w:'On an account that reached 9.82x ROAS, the plain creatives beat the polished ones after several rounds of testing. An apparel ad of the week was five colors on a rail and three words. Clarity keeps beating polish.'},
+   {c:'Sales',q:'Your ads bring in leads at a fair cost and they look qualified. Revenue is not following. Where do you look?',o:['Tighten the ad targeting','At who is following up and closing','Shorten the lead form'],a:1,w:'On one home services account the answer was outside the ad account. The client brought in stronger salespeople, close rates rose, and the account reached 9.82x ROAS.'},
+   {c:'Pricing',q:'You sell a premium product at $110 and your ads are losing money. What do you fix first?',o:['Run more ads','The product page, and the target you judge ads by','Add a discount code'],a:1,w:'The room found a product page that did not justify the price. Their advice: rebuild it to premium-brand standard, reset the target around lifetime value and a realistic cost per customer, and test gift sets.'}
   ];
   var quiz=$('#quiz'),qi=0,score=0,marks=[];
   function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
   function dots(){return '<div class="dots">'+Q.map(function(_,i){return '<i class="'+(marks[i]||(i===qi?'c':''))+'"></i>'}).join('')+'</div>'}
   function show(){
     var d=Q[qi];
-    quiz.innerHTML='<div class="qtop">'+dots()+'<span class="qscore">'+score+' of '+Q.length+'</span></div><div class="qctx">Situation '+(qi+1)+' · '+d.c+'</div><h4>'+esc(d.q)+'</h4>'+d.o.map(function(t,i){return '<button class="opt" data-i="'+i+'"><span>'+'ABC'[i]+'</span>'+esc(t)+'</button>'}).join('')+'<div id="rev"></div>';
+    quiz.innerHTML='<img class="roi-head" src="https://um-vsl-lander-concepts.vercel.app/um-landing/vsl-landers/concepts/founder-letter/assets/roascoe/roascoe-camera-excited-HEAD.webp" alt=""><div class="qtop">'+dots()+'<span class="qscore">'+score+' of '+Q.length+'</span></div><div class="qctx">Situation '+(qi+1)+' · '+d.c+'</div><h4>'+esc(d.q)+'</h4>'+d.o.map(function(t,i){return '<button class="opt" data-i="'+i+'"><span>'+'ABC'[i]+'</span>'+esc(t)+'</button>'}).join('')+'<div id="rev"></div>';
     $$('.opt',quiz).forEach(function(b){b.addEventListener('click',function(){pick(+b.dataset.i)})});
   }
   function pick(i){
@@ -526,6 +602,32 @@ footer{text-align:center;font-size:12.5px;color:var(--steel);padding:22px 20px 3
     $('#again').addEventListener('click',function(){qi=0;score=0;marks=[];show()});
   }
   show();
+
+  // calculator split bar
+  function split(){
+    var n=ids.map(function(i){var x=parseFloat(i.value);return isFinite(x)&&x>0?x:0});
+    var rev=n[0],cost=Math.min(rev,n[1]+n[2]+n[3]),pc=rev>0?cost/rev*100:100;
+    $('#split .s-cost').style.width=pc+'%';$('#split .s-cpa').style.width=(100-pc)+'%';
+  }
+  ids.forEach(function(i){i.addEventListener('input',split)});split();
+
+  // subscribe: set SUBSCRIBE_URL to the form endpoint (GHL webhook or similar) when it is ready
+  var SUBSCRIBE_URL='';
+  var sf=$('#subform'),sm=$('#submsg');
+  sf.addEventListener('submit',function(e){
+    e.preventDefault();
+    var em=$('#subemail').value.trim();
+    if(!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)){sm.className='submsg err';sm.textContent='Enter a valid email address.';return}
+    if(!SUBSCRIBE_URL){sm.className='submsg err';sm.textContent='Draft preview: signup is not connected yet, so nothing was sent.';return}
+    sm.className='submsg';sm.textContent='Sending...';
+    fetch(SUBSCRIBE_URL,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:em,source:'unicorn-report'})})
+      .then(function(r){if(!r.ok)throw 0;sm.className='submsg ok';sm.textContent='You are in. The next issue will land in your inbox.';sf.reset()})
+      .catch(function(){sm.className='submsg err';sm.textContent='That did not go through. Please try again.'});
+  });
+
+  // sticky mobile CTA: hide once the closing section is on screen
+  var mc=$('#mcta');
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){mc.classList.toggle('off',es[0].isIntersecting)},{threshold:.05}).observe($('#apply'))}
 })();
 </script>
 </body>
