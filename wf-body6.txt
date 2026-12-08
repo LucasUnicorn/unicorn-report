@@ -1,0 +1,265 @@
+<div id="ur"><div class="progress" id="progress"></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="mark" href="https://www.unicornmarketers.com/"><img src="https://files.leadconnectorhq.com/file/6b1833ca4077572081991644/ur-logo.png" alt="Unicorn Marketers" width="168"></a>
+      <span class="issue">Issue 01 · Dec 9, 2026</span>
+    </div>
+    <div class="hero-in">
+      <div class="eyebrow">The Unicorn Report</div>
+      <h1>Your Best Ads Are Dying Faster. <span>Here's What the Top 1% Are Doing About It.</span></h1>
+      <p class="sub">Every month we open the door to our private mastermind, where vetted top 1% ad operators trade what's working, what broke and what they're building. This is what they talked about.</p>
+      <div class="pills">
+        <div class="pill"><i></i>Field notes from live ad accounts</div>
+        <div class="pill"><i></i>Platform changes before they hit your CPA</div>
+        <div class="pill"><i></i>Playbooks you can run this week</div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+<main>
+
+<section id="letter" class="fade">
+  <p class="lede">Twice a week on live calls, and every day in a private Slack channel, the top 1% of ad operators compare notes from real accounts. <span class="hl">This report is the best of what they shared in the last month.</span></p>
+  <p>Names of our marketers and their clients are removed. The lessons are not.</p>
+  <p class="byline">By the Unicorn Marketers team · Published <time datetime="2026-12-09">December 9, 2026</time></p>
+</section>
+
+<section id="room" class="fade">
+  <div class="num"><span class="eyebrow">Inside the mastermind</span></div>
+  <h2>Meet the room: four Unicorn Marketers on what they built with AI this month</h2>
+  <figure class="shot"><video controls playsinline preload="none" poster="https://files.leadconnectorhq.com/file/6b1833ca472163a9ece5419e/ur-mastermind-montage-poster.jpg" src="https://files.leadconnectorhq.com/file/6b1833bde2f2c92c59d09545/ur-mastermind-montage.mp4"></video><figcaption>From a live mastermind call: four Unicorn Marketers on what they built with AI this month. Under 2 minutes.</figcaption></figure>
+</section>
+
+<section id="signal" class="fade">
+  <div class="num"><b>01</b><span class="eyebrow">The Signal</span></div>
+  <h2>Proven winners are burning out, and "relaunch the old ad" stopped working</h2>
+  <p class="lede">The most active thread of the past month started with a simple observation: creative that used to run for a year is now fading in weeks.</p>
+  <p>One Unicorn manages a food subscription brand that had recycled the same video ads for a couple of years. They always came back strong. Over the last few months they work briefly or not at all. Another, on a real estate offer, watched three top ads with more than $50K in combined spend die at the same time, after close to a year of steady performance. Her CPA began climbing around the time Meta's latest Andromeda update rolled out, and Meta started flagging the account for low creative diversity.</p>
+  <p>Nobody in the room claimed certainty about the cause. What they did agree on is the job: <span class="hl">Meta now finds buyers through the ads you give it, so fewer distinct ads means a smaller pool of buyers.</span></p>
+
+  <h3>Four fixes our operators are running right now</h3>
+  <div class="grid2">
+    <div class="card fix"><span class="tag">Fix 1</span><h4>Name the buyer in the first line</h4><p>Keep the winning video. Rewrite the hook and copy to call out exactly who it's for. Vague ads now collect vague traffic.</p></div>
+    <div class="card fix"><span class="tag">Fix 2</span><h4>Recut the winners</h4><p>One operator had AI catalog his best videos, then spliced the strongest scenes into new sequences. Same proven footage, new ad as far as Meta is concerned.</p></div>
+    <div class="card fix"><span class="tag">Fix 3</span><h4>Fill the angles Meta says are missing</h4><p>Meta now shows a creative diversity readout inside the ad builder, with the angles it thinks your ad set lacks. Our operators are using it as a brief: one new ad for each gap, tested against a single upload.</p></div>
+    <div class="card fix"><span class="tag">Fix 4</span><h4>Turn organic formats into ads</h4><p>Formats already winning in the feed organically are being rebuilt as paid ads to widen the mix. Early results are positive.</p></div>
+  </div>
+
+  <div class="card feat">
+    <img src="https://files.leadconnectorhq.com/file/6b18888767610dae7f5d9c6b/ur-meta-diversity.png" alt="Meta's creative diversity view in ad setup, showing 2 of 5 audience needs met in an ad set" loading="lazy">
+    <div>
+      <span class="tag">Fix 3 in practice</span>
+      <h4>Meta now shows you which angles are missing</h4>
+      <p>This is the new view inside ad setup. One of our operators spotted it on November 19.</p>
+      <ul>
+        <li>Green checks are the audience needs your ad set already meets.</li>
+        <li>Red marks are the gaps Meta wants filled.</li>
+        <li>Our operators build one new ad for each gap and test it against a single upload.</li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="card tool has-roi">
+    <img class="roi-head" src="https://files.leadconnectorhq.com/file/6b1833ca472163a9ece54194/ur-roascoe-headset-gesturing.webp" alt="Roi, the Unicorn Marketers mascot, wearing a headset" loading="lazy">
+    <h4>Is it a new concept, or a new coat of paint?</h4>
+    <p class="hint">Think of the last "new" ad your team launched. Compared with your current winner, tap what changed.</p>
+    <div class="chips" id="chips">
+      <button class="chip" aria-pressed="false" data-k="1">A different person</button>
+      <button class="chip" aria-pressed="false" data-k="1">A different problem</button>
+      <button class="chip" aria-pressed="false" data-k="1">A different promise</button>
+      <button class="chip" aria-pressed="false" data-k="1">A different format</button>
+      <button class="chip" aria-pressed="false" data-k="0">Headline or color swap</button>
+    </div>
+    <div class="verdict" id="verdict" aria-live="polite"><b>Tap what changed</b>Meta judges your ads by how different they are, not how many you have.</div>
+  </div>
+  <p class="src">Related reading: <a href="https://www.unicornmarketers.com/blog/how-to-hire-a-meta-ads-expert">Hire for what Meta can't automate</a></p>
+</section>
+
+<section id="watch" class="fade">
+  <div class="num"><b>02</b><span class="eyebrow">Platform Watch</span></div>
+  <h2>Five changes our operators caught in live accounts</h2>
+  <p>None of these came from a press release. Each was flagged by a Unicorn inside a client account, then confirmed or challenged by others within hours.</p>
+  <div class="watch" id="watchlist">
+    <div class="card w open">
+      <button aria-expanded="true"><span class="tag a">Meta</span>Lead forms are being rejected for location and age questions</button>
+      <div class="body"><p><strong>What we saw:</strong> A home services rebate campaign had every ad on one form rejected, including exact copies of ads that were live and approved. A second review didn't help.</p><p><strong>The fix:</strong> Two Unicorns traced it to the form, not the creative. Zip code and "which city do you live in" questions are common triggers. Removing the city question got the ads approved the same day. Rephrase as a yes or no ("Do you live near X?") and replace the form on every ad that uses it.</p></div>
+    </div>
+    <div class="card w">
+      <button aria-expanded="false"><span class="tag a">Meta</span>Placement controls are turning into bids</button>
+      <div class="body"><p><strong>What we saw:</strong> In some accounts, excluding a placement now means setting a negative 100% bid on it instead of unchecking a box. Several operators see it on client accounts.</p><p><strong>What to do:</strong> No performance difference in early tests. Treat it as one more reason to review placements weekly.</p><figure class="shot sm"><img src="https://files.leadconnectorhq.com/file/6b18888779edb307ddb4b01c/ur-meta-placement-bids.png" alt="Meta's value rules window, where each placement is selected and given a bid adjustment" loading="lazy"><figcaption>Where it shows up: placements are picked inside Meta's value rules and given a bid adjustment.</figcaption></figure></div>
+    </div>
+    <div class="card w">
+      <button aria-expanded="false"><span class="tag a">Meta</span>Audience Network traffic is surging, and it doesn't convert</button>
+      <div class="body"><p><strong>What we saw:</strong> Across multiple accounts, Audience Network volume jumped. Click-through rates looked great. Sales did not move.</p><p><strong>What to do:</strong> If your CTR improved while conversions stayed flat, break results down by placement before you celebrate. One operator who normally runs all placements now excludes it by default.</p></div>
+    </div>
+    <div class="card w">
+      <button aria-expanded="false"><span class="tag g">Reddit</span>Cheap reach, weak return: a $10K test</button>
+      <div class="body"><p><strong>What we saw:</strong> About $10K through Reddit's automated campaigns in a month. Under 1x ROAS after scaling, but steady conversions and far cheaper CPMs than Meta. A second operator saw it fail on high-ticket furniture.</p><p><strong>What to do:</strong> Test it as a top-of-funnel channel with clear eyes, not as a ROAS engine. Targeting by subreddit and search keyword is the draw.</p></div>
+    </div>
+    <div class="card w">
+      <button aria-expanded="false"><span class="tag">Google</span>Performance Max: check where the money lands</button>
+      <div class="body"><p><strong>What we saw:</strong> Questions about new PMax betas led to a practical rule from one of our Google specialists.</p><p><strong>What to do:</strong> Use the channel performance view to confirm most spend lands in Search and Shopping. A second PMax campaign can push your evergreen one into less efficient networks.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="ask" class="fade">
+  <div class="num"><b>03</b><span class="eyebrow">Ask the Mastermind</span></div>
+  <h2>"Meta is crushing it. Google has spent $540 for zero leads."</h2>
+  <p>This is what the room looks like when one operator gets stuck. A Unicorn running ads for a residential roofing contractor posted this at 6:41 PM on a Monday. Watch how fast the answers came.</p>
+  <div class="card thread" id="thread">
+    <div class="msg"><div class="av">UM</div><div class="bub"><div class="who">Unicorn Marketer <span>Home services · 6:41 PM</span></div>Roofing client, $25K to $30K jobs. Meta is producing leads at about $100. Google Search is two weeks old: 57 clicks, zero leads. The same form that converts on Meta isn't converting from search. Gut check?</div></div>
+    <div class="msg reply"><div class="av b">G1</div><div class="bub"><div class="who">Unicorn · Google specialist <span>6:43 PM</span></div>Don't bid for clicks. Switch to maximizing conversions and give it three to five days before judging delivery.</div></div>
+    <div class="msg reply"><div class="av c">G2</div><div class="bub"><div class="who">Unicorn · Lead gen <span>6:53 PM</span></div>What search terms are you winning? Are they high intent?</div></div>
+    <div class="msg reply"><div class="av">UM</div><div class="bub"><div class="who">Unicorn Marketer <span>6:58 PM</span></div>That's the problem. Only about 2 of the 18 visible clicks were real buyers. The rest were DIY research and competitor names. We show up for the high-intent searches but barely get clicked.</div></div>
+    <div class="msg reply"><div class="av c">G2</div><div class="bub"><div class="who">Unicorn · Lead gen <span>7:00 PM</span></div>Then you're winning the junk and losing the searches that matter. Exact match only on high-intent terms. If search is too expensive in that market, try Performance Max with your best Meta creative.</div></div>
+    <div class="msg reply"><div class="av s">G3</div><div class="bub"><div class="who">Unicorn · Unit economics <span>Overnight</span></div>Run the landing page through Keyword Planner and see what Google thinks you sell. If the page's metadata is weak, Google can't match you to the right searches.</div></div>
+    <button class="btn" id="play">Play the thread</button>
+  </div>
+  <div class="thread-meta">
+    <div class="stat"><b>&lt;2 min</b><span>to the first reply</span></div>
+    <div class="stat"><b>20</b><span>replies in about 24 hours</span></div>
+    <div class="stat"><b>4</b><span>specialists weighed in</span></div>
+  </div>
+  <div class="card chart">
+    <div class="chart-h"><div><span class="tag">The diagnosis</span><h4>57 paid clicks. About 2 real buyers.</h4></div><img src="https://files.leadconnectorhq.com/file/6b1833cae2f2c92c59d09710/ur-roascoe-glasses-tablet-chart.webp" alt="Roi, the Unicorn Marketers mascot, holding a tablet with a chart" loading="lazy"></div>
+    <div class="bar-row"><span>Clicks paid for</span><div class="bar"><i style="width:100%"></i></div><b>57</b></div>
+    <div class="bar-row"><span>Clicks where Google showed the search</span><div class="bar"><i style="width:31.6%"></i></div><b>~18</b></div>
+    <div class="bar-row"><span>Clear buyers among those</span><div class="bar"><i class="hot" style="width:3.5%"></i></div><b>~2</b></div>
+    <p class="chart-note">The budget was winning research and DIY searches and losing the ones that end in a signed job. That is what the room spotted in under 20 minutes.</p>
+  </div>
+  <p style="margin-top:16px">The changes are in flight now. The point for you: <span class="hl">your account is never one person's best guess.</span></p>
+</section>
+
+<section id="subscribe" class="fade">
+  <div class="card subcard">
+    <img src="https://files.leadconnectorhq.com/file/6b1833ca23d7e7372b4b3f86/ur-roascoe-hoodie-laptop-under-arm.webp" alt="Roi, the Unicorn Marketers mascot" loading="lazy">
+    <div>
+      <span class="eyebrow">Monthly</span>
+      <h2 style="font-size:26px;margin:6px 0 8px">Get the next issue</h2>
+      <p>One email a month with the best of the room. No filler.</p>
+      <iframe class="subframe" src="https://api.leadconnectorhq.com/widget/form/SfGbvY2ln1qt3M9fmsLq" title="Subscribe to The Unicorn Report" loading="lazy" scrolling="no"></iframe>
+    </div>
+  </div>
+</section>
+
+<section id="wins" class="fade">
+  <div class="num"><b>04</b><span class="eyebrow">Wins from the Field</span></div>
+  <h2>Simple beat polished. Again.</h2>
+  <div class="grid2">
+    <div class="card fix"><span class="tag g">9.82x ROAS</span><h4>HVAC account, built from zero</h4><p>No history and no learnings to start from. After several rounds of testing, the plain creatives beat the polished ones. The other half of the win was outside the ad account: the client brought in stronger salespeople and close rates rose. Lead quality and close rate travel together.</p></div>
+    <div class="card fix"><span class="tag g">Back to profit</span><h4>A supplement page Meta kept restricting</h4><p>A compliance-restricted product reached positive ROAS on Meta with a custom landing page. What moved it: compliant copy, leading with ingredients, and treating "how to use it" as a clarity point instead of an afterthought.</p></div>
+  </div>
+  <div class="card fix wide"><img src="https://files.leadconnectorhq.com/file/6b188887869c241de928ebd8/ur-ad-of-week.jpg" alt="Bundle ad with five colors of merino underwear hanging on a wooden rail and the line Mix. Match. Save." loading="lazy"><div><span class="tag">Ad of the week</span><h4>Five colors on a rail, three words of copy</h4><p>The top performer for a merino apparel brand was a bundle ad with no model: five colors hanging on a rail and the line "Mix. Match. Save." It answers a new customer's first question, which is whether they can get more than one.</p></div></div>
+  <div class="card fix voice">
+    <span class="tag">Client voice</span><h4>Five 5-star client reviews in three weeks</h4>
+    <p>Between October 30 and November 20, five different Unicorns earned 5-star reviews from the businesses they work with. Here they are, as posted on Trustpilot and Google, with reviewer and company names removed.</p>
+    <div class="rev-view" id="revview"><div class="rev-track" id="revtrack"><a href="https://files.leadconnectorhq.com/file/6b188892dc23db86cf142b38/ur-review-2.png" target="_blank" rel="noopener"><img src="https://files.leadconnectorhq.com/file/6b188892dc23db86cf142b38/ur-review-2.png" alt="Five-star Trustpilot review from a DTC founder describing a site migration and a MER dashboard built by their Unicorn Marketer" loading="lazy"></a><a href="https://cdn.prod.website-files.com/68f001e7279af19affc870b6/6b188bed7830989259cd1740_ur-review-3.png" target="_blank" rel="noopener"><img src="https://cdn.prod.website-files.com/68f001e7279af19affc870b6/6b188bed7830989259cd1740_ur-review-3.png" alt="Five-star Google review from a Chief Marketing Officer describing a 10x increase in creative output" loading="lazy"></a><a href="https://files.leadconnectorhq.com/file/6b188895dc23db86cf142b94/ur-review-1.png" target="_blank" rel="noopener"><img src="https://files.leadconnectorhq.com/file/6b188895dc23db86cf142b94/ur-review-1.png" alt="Five-star Trustpilot review titled Extension of the team" loading="lazy"></a><a href="https://cdn.prod.website-files.com/68f001e7279af19affc870b6/6b188bed782fc5f55113ae1f_ur-review-5.png" target="_blank" rel="noopener"><img src="https://cdn.prod.website-files.com/68f001e7279af19affc870b6/6b188bed782fc5f55113ae1f_ur-review-5.png" alt="Five-star Google review from a CFO comparing Unicorn Marketers with hiring in-house or an agency" loading="lazy"></a><a href="https://cdn.prod.website-files.com/68f001e7279af19affc870b6/6b188bed38313f05fc8b30fb_ur-review-4.png" target="_blank" rel="noopener"><img src="https://cdn.prod.website-files.com/68f001e7279af19affc870b6/6b188bed38313f05fc8b30fb_ur-review-4.png" alt="Five-star Google review about lead quality, strategy input and communication" loading="lazy"></a></div></div>
+    <div class="rev-nav"><button type="button" data-d="-1" aria-label="Previous review">&#8249;</button><span id="revn">1 / 5</span><button type="button" data-d="1" aria-label="Next review">&#8250;</button></div>
+  </div>
+  <div class="quote">The pattern across the HVAC account, the bundle ad and a teardown of one brand's static ads was the same: clarity and believability beat production value.</div>
+</section>
+
+<section id="desk" class="fade">
+  <div class="num"><b>05</b><span class="eyebrow">Max's Desk + The AI Lab</span></div>
+  <h2>A 1914 salt ad, and what the room built with AI this month</h2>
+  <p>Two things our co-founder Max Finn spent the month on: old ads that would still beat most of what runs today, and new tools that did not exist a year ago.</p>
+  <div class="reel">
+    <div class="reel-frame"><iframe src="https://www.instagram.com/reel/Df3qWNhgS8P/embed" title="Max Finn on the 1914 Morton Salt ad" loading="lazy" allowfullscreen scrolling="no"></iframe><a href="https://www.instagram.com/reel/Df3qWNhgS8P/">Watch on Instagram</a></div>
+    <div>
+      <span class="tag">1914</span>
+      <h3 style="margin-top:8px">Morton Salt: show it doing the thing</h3>
+      <p>A girl in the rain with salt pouring freely behind her. The picture makes the claim, so the copy underneath needs about a dozen words. The famous slogan was roughly the fifth attempt.</p>
+      <p><b>Your move:</b> Find one ad where you explain what the product does. Replace the explanation with footage of it happening.</p>
+    </div>
+  </div>
+  <div class="grid2">
+    <div class="card fix lesson"><svg viewBox="0 0 120 70" aria-hidden="true"><rect x="8" y="14" width="60" height="42" rx="6" fill="#e8f6ff" stroke="#cae8f2"/><text x="38" y="41" text-anchor="middle" font-size="13" font-weight="900" fill="#546787">50% OFF</text><line x1="14" y1="50" x2="62" y2="20" stroke="#2483c4" stroke-width="4" stroke-linecap="round"/><path d="M82 22l12-6 12 6 6 14-8 3v17H84V39l-8-3z" fill="#2483c4"/><path d="M94 16v40" stroke="#fff" stroke-width="2"/></svg><span class="tag">2011</span><h4>Patagonia: say what nobody else will</h4><p>While every brand shouted discounts, Patagonia ran an ad telling people not to buy its jacket. <b>Your move:</b> before your next promotional email, ask what you could say that a competitor could not.</p></div>
+    <div class="card fix lesson"><svg viewBox="0 0 120 70" aria-hidden="true"><rect x="6" y="8" width="108" height="54" rx="8" fill="#e8f6ff" stroke="#cae8f2"/><g fill="#abe5fa" stroke="#2483c4" stroke-width="1.5"><circle cx="22" cy="24" r="7"/><circle cx="42" cy="24" r="7"/><circle cx="62" cy="24" r="7"/><circle cx="82" cy="24" r="7"/><circle cx="102" cy="24" r="7"/><circle cx="22" cy="46" r="7"/><circle cx="62" cy="46" r="7"/><circle cx="82" cy="46" r="7"/><circle cx="102" cy="46" r="7"/></g><circle cx="42" cy="46" r="7" fill="none" stroke="#2483c4" stroke-width="1.5" stroke-dasharray="3 3"/></svg><span class="tag">1950s</span><h4>Bubble Wrap: change the buyer first</h4><p>It began as textured wallpaper and did not sell. The product never changed. The buyer did. <b>Your move:</b> write your best ad's first line three ways for three buyers and let the spend pick the market.</p></div>
+  </div>
+  <h3>Built with AI in the last month</h3>
+  <div class="grid2 three">
+    <div class="card fix"><span class="tag">Video</span><h4>A full sales video, edited with AI</h4><p>Max edited our new 10-minute VSL entirely with Claude, then cut six shorter ad versions the next day.</p></div>
+    <div class="card fix"><span class="tag">Automation</span><h4>Winners that multiply themselves</h4><p>One Unicorn's system flags a winning ad by its KPIs and rebuilds it in the formats it is missing. A human approves every output.</p></div>
+    <div class="card fix"><span class="tag">Recognition</span><h4>Meta asked a Unicorn for advice</h4><p>Meta's API team spent an hour interviewing one of our operators about the tools he built on top of Ads Manager.</p></div>
+  </div>
+  <div class="quote"><b>Max's rules for editing video with AI:</b> point the AI to the file instead of uploading it, test a new model on your own work before switching, and call out anything that looks fake.</div>
+  <p class="src">Source: <a href="https://www.instagram.com/maxfinn/">Max Finn on Instagram</a></p>
+</section>
+
+
+
+<section id="challenge" class="fade">
+  <div class="num"><b>06</b><span class="eyebrow">The Challenge</span></div>
+  <h2>Five calls every brand running ads has to make. Would you match the room?</h2>
+  <p>Each of these came up in the mastermind in the last month. Pick what you would do, then see what the top 1% said.</p>
+  <div class="card quiz has-roi" id="quiz" aria-live="polite"></div>
+</section>
+
+<section id="playbooks" class="fade">
+  <span class="eyebrow">Keep reading</span>
+  <h2 style="font-size:24px;margin-top:8px">Four playbooks from the blog</h2>
+  <ul class="links">
+    <li><a href="https://www.unicornmarketers.com/blog/how-to-hire-a-meta-ads-expert">Hire for the three jobs Meta can't automate</a><span>Hiring</span></li>
+    <li><a href="https://www.unicornmarketers.com/blog/google-ads-for-subscription-supplement-brands">Stop bidding to the first order</a><span>Google</span></li>
+    <li><a href="https://www.unicornmarketers.com/blog/how-to-hand-over-an-ad-account">The one-question ad account handover test</a><span>Operations</span></li>
+    <li><a href="https://www.unicornmarketers.com/blog/when-should-you-switch-ad-agencies">When to switch ad partners, and when to wait</a><span>Strategy</span></li>
+  </ul>
+  <div class="card tool" style="margin-top:18px">
+    <h4>One number every brand should know: your maximum CPA</h4>
+    <p class="hint">Judge every new customer against first-order math. Repeat purchases are upside, not permission to overpay.</p>
+    <div class="calc" id="calc">
+      <div><label for="c1">First-order revenue ($)</label><input id="c1" type="number" inputmode="decimal" min="0" value="45"></div>
+      <div><label for="c2">Product cost ($)</label><input id="c2" type="number" inputmode="decimal" min="0" value="10"></div>
+      <div><label for="c3">Shipping ($)</label><input id="c3" type="number" inputmode="decimal" min="0" value="5"></div>
+      <div><label for="c4">Fees and discounts ($)</label><input id="c4" type="number" inputmode="decimal" min="0" value="2"></div>
+      <div class="split" id="split" aria-hidden="true"><i class="s-cost"></i><i class="s-cpa"></i></div>
+      <div class="split-key"><span><i class="k-cost"></i>Costs</span><span><i class="k-cpa"></i>Room to buy a customer</span></div>
+      <div class="out"><span id="calcnote">The most you can pay to acquire a customer and break even on the first order.</span><b id="cpa">$28</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="fade">
+  <div class="num"><b>+</b><span class="eyebrow">Quick answers</span></div>
+  <h2>Questions this issue answers</h2>
+  <div class="card faq"><h3>Why are my best-performing Meta ads dying faster?</h3><p>Operators in our mastermind are seeing creative that used to run for a year fade in weeks. Nobody claimed certainty about the cause, but the timing lines up with Meta's latest Andromeda update and with Meta flagging accounts for low creative diversity. Meta now finds buyers through the ads you give it, so fewer distinct ads means a smaller pool of buyers.</p></div>
+  <div class="card faq"><h3>How do you fix creative fatigue on Meta ads?</h3><p>Our operators are running four fixes: name the buyer in the first line of a winning video, recut proven footage into new sequences, build one new ad for each angle Meta's creative diversity readout says is missing, and rebuild formats that already win organically as paid ads.</p></div>
+  <div class="card faq"><h3>Why are my Meta lead form ads being rejected?</h3><p>In the accounts our operators reviewed, the cause was the form, not the creative. Zip code and "which city do you live in" questions are common triggers. Remove the city question or rephrase it as a yes or no question, then replace the form on every ad that uses it.</p></div>
+  <div class="card faq"><h3>Why is Google Search getting clicks but no leads?</h3><p>In one roofing account, 57 paid clicks included only about 2 clear buyers. The budget was winning research and DIY searches and losing the high-intent ones. The room's advice: bid to maximize conversions instead of clicks, use exact match on high-intent terms, and check what Google thinks the landing page sells.</p></div>
+</section>
+
+</main>
+
+<aside class="rail">
+  <nav class="card toc" id="toc" aria-label="In this issue">
+    <h4>In this issue</h4>
+    <a href="#signal"><b>01</b>The Signal: winners are burning out</a>
+    <a href="#watch"><b>02</b>Platform Watch</a>
+    <a href="#ask"><b>03</b>Ask the Mastermind</a>
+    <a href="#subscribe"><b>+</b>Get the next issue</a>
+    <a href="#wins"><b>04</b>Wins from the Field</a>
+    <a href="#desk"><b>05</b>Max's Desk + The AI Lab</a>
+    <a href="#challenge"><b>06</b>The 5-question challenge</a>
+  </nav>
+  <div class="card side">
+    <h4>Short on time?</h4>
+    <p>Five real situations from the room. See if you would make the same call as the top 1%.</p>
+    <a href="#challenge">Take the challenge</a>
+  </div>
+</aside>
+</div>
+
+<div class="close" id="apply">
+  <div class="eyebrow" style="color:var(--sky)">One operator. A room full of experts behind them.</div>
+  <h2 style="margin-top:12px">Everything above came from one month inside one Slack channel</h2>
+  <p>Every Unicorn Marketer works with that room behind them. If you want it working on your account, this is where to start.</p>
+  <a class="btn lg" href="https://www.unicornmarketers.com/">Apply to find your Unicorn</a>
+  <small>Ten questions, then a short call with Jeremy.</small>
+</div>
+<div class="mcta" id="mcta"><span>Want a top 1% operator on your ads?</span><a class="btn" href="https://www.unicornmarketers.com/">Apply</a></div>
+<footer>Look at you, scrolling champion. © 2026 Unicorn Marketers. Marketer and client names are withheld by design.</footer></div>
