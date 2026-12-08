@@ -1,0 +1,99 @@
+<script>(function(){
+  var H=document.getElementById('ur-report');if(!H)return;if(!H.shadowRoot){var T=H.querySelector('template');if(!T)return;H.attachShadow({mode:'open'}).appendChild(T.content)}var R=H.shadowRoot;var $=function(s,r){return (r||R).querySelector(s)}, $$=function(s,r){return [].slice.call((r||R).querySelectorAll(s))};R.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var t=R.getElementById(a.getAttribute('href').slice(1));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}});
+
+  // reading progress
+  var bar=$('#progress');
+  function prog(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop||document.body.scrollTop)/max*100:0)+'%'}
+  addEventListener('scroll',prog,{passive:true});prog();
+
+  // fade in + toc highlight
+  var links=$$('#toc a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in')}})},{threshold:.08});
+    $$('.fade').forEach(function(el){io.observe(el)});
+    var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-30% 0px -60% 0px'});
+    $$('main section[id]').forEach(function(s){spy.observe(s)});
+  } else { $$('.fade').forEach(function(el){el.classList.add('in')}) }
+
+  // concept checker
+  var v=$('#verdict');
+  $$('#chips .chip').forEach(function(c){c.addEventListener('click',function(){
+    c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')==='true'?'false':'true');
+    var on=$$('#chips .chip[aria-pressed=true]');
+    var real=on.filter(function(x){return x.dataset.k==='1'}).length;
+    if(!on.length){v.className='verdict';v.innerHTML='<b>Tap what changed</b>Meta judges your ads by how different they are, not how many you have.'}
+    else if(real===0){v.className='verdict no';v.innerHTML="<b>That's an iteration, not a concept.</b>A new headline or color on a past winner gives Meta nothing new to find buyers with. It will fatigue on the same schedule as the original."}
+    else if(real===1){v.className='verdict yes';v.innerHTML='<b>New concept.</b>One real change is enough to count. Our operators aim to ship new concepts like this every week.'}
+    else{v.className='verdict yes';v.innerHTML='<b>New concept, and a bold one.</b>'+real+' things changed at once. Great for reach. If it wins, test each change on its own so you know which one did the work.'}
+  })});
+
+  // accordion
+  $$('#watchlist .w button').forEach(function(b){b.addEventListener('click',function(){
+    var w=b.parentNode,open=w.classList.toggle('open');b.setAttribute('aria-expanded',open)})});
+
+  // thread playback
+  var replies=$$('#thread .reply'),play=$('#play'),timers=[];
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function run(){
+    timers.forEach(clearTimeout);timers=[];
+    replies.forEach(function(r){r.classList.remove('show')});
+    play.textContent='Playing...';play.disabled=true;
+    replies.forEach(function(r,i){timers.push(setTimeout(function(){r.classList.add('show');if(i===replies.length-1){play.textContent='Replay';play.disabled=false}},reduce?0:700*(i+1)))});
+  }
+  play.addEventListener('click',run);
+  if('IntersectionObserver' in window){var once=new IntersectionObserver(function(es){if(es[0].isIntersecting){once.disconnect();run()}},{threshold:.35});once.observe($('#thread'))}
+  else{replies.forEach(function(r){r.classList.add('show')});play.textContent='Replay'}
+
+  // calculator
+  var ids=['c1','c2','c3','c4'].map(function(i){return $('#'+i)});
+  function calc(){
+    var n=ids.map(function(i){var x=parseFloat(i.value);return isFinite(x)&&x>0?x:0});
+    var r=n[0]-n[1]-n[2]-n[3];
+    $('#cpa').textContent=(r<0?'-$':'$')+Math.abs(r).toFixed(r%1?2:0);
+    $('#calcnote').textContent=r<=0?'There is no room to buy a customer on the first order. Fix margin or offer before you spend on ads.':'The most you can pay to acquire a customer and break even on the first order.';
+  }
+  ids.forEach(function(i){i.addEventListener('input',calc)});calc();
+
+  // challenge
+  var Q=[
+   {c:'Creative',q:'Your best ad ran profitably for a year. Now it has stopped working. What do you do?',o:['Pause it for a few weeks, then relaunch it','Keep it running and raise the budget','Brief new concepts aimed at new buyers'],a:2,w:'Across several accounts in the room, relaunched winners now work briefly or not at all. What is working: new concepts that name the buyer in the first line, recut footage and fresh formats.'},
+   {c:'Reporting',q:'Your weekly report shows click-through rate jumping. Sales are flat. What do you ask first?',o:['Can we scale while clicks are cheap?','Where are our ads actually showing?','Should we change the offer?'],a:1,w:'Several operators saw one low-quality placement surge across accounts. It inflates click-through rate and does not convert. Check where the ads ran before you celebrate.'},
+   {c:'Creative',q:'You have budget for one new ad this week. Which do you bet on?',o:['A polished, studio-quality brand video','A plain ad that states the offer clearly','Whichever one the team likes most'],a:1,w:'On an account that reached 9.82x ROAS, the plain creatives beat the polished ones after several rounds of testing. An apparel ad of the week was five colors on a rail and three words. Clarity keeps beating polish.'},
+   {c:'Sales',q:'Your ads bring in leads at a fair cost and they look qualified. Revenue is not following. Where do you look?',o:['Tighten the ad targeting','At who is following up and closing','Shorten the lead form'],a:1,w:'On one home services account the answer was outside the ad account. The client brought in stronger salespeople, close rates rose, and the account reached 9.82x ROAS.'},
+   {c:'Pricing',q:'You sell a premium product at $110 and your ads are losing money. What do you fix first?',o:['Run more ads','The product page, and the target you judge ads by','Add a discount code'],a:1,w:'The room found a product page that did not justify the price. Their advice: rebuild it to premium-brand standard, reset the target around lifetime value and a realistic cost per customer, and test gift sets.'}
+  ];
+  var quiz=$('#quiz'),qi=0,score=0,marks=[];
+  function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+  function dots(){return '<div class="dots">'+Q.map(function(_,i){return '<i class="'+(marks[i]||(i===qi?'c':''))+'"></i>'}).join('')+'</div>'}
+  function show(){
+    var d=Q[qi];
+    quiz.innerHTML='<img class="roi-head" src="https://files.leadconnectorhq.com/file/6b1833ca869c241de91d03a9/ur-roascoe-cap-arms-crossed.webp" alt=""><div class="qtop">'+dots()+'<span class="qscore">'+score+' of '+Q.length+'</span></div><div class="qctx">Situation '+(qi+1)+' · '+d.c+'</div><h4>'+esc(d.q)+'</h4>'+d.o.map(function(t,i){return '<button class="opt" data-i="'+i+'"><span>'+'ABC'[i]+'</span>'+esc(t)+'</button>'}).join('')+'<div id="rev"></div>';
+    $$('.opt',quiz).forEach(function(b){b.addEventListener('click',function(){pick(+b.dataset.i)})});
+  }
+  function pick(i){
+    var d=Q[qi],ok=i===d.a;if(ok)score++;marks[qi]=ok?'r':'x';
+    $$('.opt',quiz).forEach(function(b,k){b.disabled=true;if(k===d.a)b.classList.add('right');else if(k===i)b.classList.add('wrong')});
+    $('.dots',quiz).outerHTML=dots();$('.qscore',quiz).textContent=score+' of '+Q.length;
+    $('#rev').innerHTML='<div class="reveal"><b>'+(ok?'Same call as the room.':'The room went another way.')+'</b>'+esc(d.w)+'</div><button class="btn" id="next">'+(qi<Q.length-1?'Next situation':'See my score')+'</button>';
+    var n=$('#next');n.addEventListener('click',function(){qi++;qi<Q.length?show():done()});n.focus();
+  }
+  function done(){
+    var m=score===5?['You would hold your own in the room.','Five for five. These calls took experienced operators a full thread to settle.']:score>=3?['Sharp instincts.','You matched the room on most of these. The misses are the kind a second expert opinion catches.']:['These are harder than they look.','Each one stumped an experienced operator first, which is why it was brought to the room.'];
+    quiz.innerHTML='<div class="final"><div class="big">'+score+'/5</div><h4>'+m[0]+'</h4><p>'+m[1]+'</p><button class="btn" id="again">Try again</button></div>';
+    $('#again').addEventListener('click',function(){qi=0;score=0;marks=[];show()});
+  }
+  show();
+
+  // calculator split bar
+  function split(){
+    var n=ids.map(function(i){var x=parseFloat(i.value);return isFinite(x)&&x>0?x:0});
+    var rev=n[0],cost=Math.min(rev,n[1]+n[2]+n[3]),pc=rev>0?cost/rev*100:100;
+    $('#split .s-cost').style.width=pc+'%';$('#split .s-cpa').style.width=(100-pc)+'%';
+  }
+  ids.forEach(function(i){i.addEventListener('input',split)});split();
+
+
+  // sticky mobile CTA: hide once the closing section is on screen
+  var mc=$('#mcta');
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){mc.classList.toggle('off',es[0].isIntersecting)},{threshold:.05}).observe($('#apply'))}
+})();</script>

@@ -1,0 +1,504 @@
+<div id="ur-report"><template shadowrootmode="open"><style>:host{display:block}
+
+:host{
+  --navy:#191e28; --steel:#546787; --muted:#4d5b72; --blue:#2483c4; --blue-dk:#1c6ea8; --cyan:#00ACE9;
+  --white:#fff; --off:#f9f9f9; --ice:#f0fbff; --ice-2:#e8f6ff; --line:#cae8f2; --sky:#abe5fa;
+  --r-card:16px; --r-btn:6px;
+  --shadow-soft:0 1px 2px rgba(25,30,40,.04),0 12px 32px -12px rgba(25,30,40,.14);
+  --shadow-lift:0 2px 4px rgba(25,30,40,.05),0 28px 60px -24px rgba(25,30,40,.28);
+  --letter:700px; --rail:320px;
+}
+*{box-sizing:border-box}
+
+:host{margin:0;font-family:Gotham,Montserrat,Arial,sans-serif;color:var(--navy);background:#fff;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--blue-dk)}
+h1,h2,h3{font-weight:900;line-height:1.12;letter-spacing:-.01em;margin:0;text-wrap:balance}
+p{margin:0 0 16px;color:var(--navy)}
+.preview-bar{background:var(--navy);color:#cfe9f7;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:7px 12px}
+.progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));z-index:50}
+
+/* hero */
+.hero{background:
+  linear-gradient(rgba(36,131,196,.06) 1px,transparent 1px) 0 0/100% 52px,
+  linear-gradient(90deg,rgba(36,131,196,.06) 1px,transparent 1px) 0 0/52px 100%,
+  linear-gradient(180deg,#c9edfb 0%,#e8f6ff 55%,#fff 100%);
+  padding:22px 20px 40px}
+.wrap{max-width:1080px;margin:0 auto}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:38px}
+.mark{font-weight:900;font-size:21px;letter-spacing:.04em;line-height:1;color:var(--navy);text-decoration:none}
+.mark img{display:block;height:auto}
+.issue{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--steel)}
+.jump{display:inline-block;margin-top:22px;font-weight:800;font-size:15px;color:var(--blue-dk);text-decoration:none;border-bottom:2px solid var(--sky);padding-bottom:2px}
+.jump:hover{border-color:var(--blue)}
+.btn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;font-size:14px;padding:11px 18px;border-radius:var(--r-btn);text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:background .15s,transform .15s}
+.btn:hover{background:var(--blue-dk);transform:translateY(-1px)}
+.btn.lg{font-size:16px;padding:15px 26px}
+.eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+.hero-in{text-align:center;max-width:860px;margin:0 auto}
+.hero h1{font-size:clamp(32px,5.2vw,50px);margin:14px 0 18px}
+.hero h1 span{color:var(--blue)}
+.hero .sub{font-size:19px;color:var(--muted);max-width:640px;margin:0 auto 24px}
+.pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 10px;font-size:13px;font-weight:700;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-soft)}
+.pill i{width:20px;height:20px;border-radius:50%;background:var(--blue);display:grid;place-items:center;flex:none}
+.pill i:after{content:"";width:8px;height:4px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translateY(-1px)}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:860px;margin:34px auto 0}
+.stat{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);padding:16px 18px;text-align:left;box-shadow:var(--shadow-soft)}
+.stat b{display:block;font-size:30px;font-weight:900;color:var(--blue);line-height:1.1}
+.stat span{font-size:13px;color:var(--muted);line-height:1.35;display:block;margin-top:4px}
+
+/* layout */
+.layout{display:grid;grid-template-columns:minmax(0,var(--letter)) var(--rail);gap:44px;justify-content:center;padding:36px 20px 20px}
+.rail{position:sticky;top:24px;align-self:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow-soft)}
+.toc{padding:18px 18px 12px}
+.toc h4{margin:0 0 10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:800}
+.toc a{display:flex;gap:10px;align-items:baseline;padding:7px 8px;border-radius:8px;text-decoration:none;color:var(--muted);font-size:14px;font-weight:600;line-height:1.3}
+.toc a b{font-weight:800;color:var(--steel);font-size:11px;width:18px;flex:none}
+.toc a.on{background:var(--ice);color:var(--navy)}
+.toc a.on b{color:var(--blue)}
+.apply{margin-top:14px;padding:18px;background:linear-gradient(180deg,var(--ice),#fff)}
+.apply h4{margin:0 0 4px;font-size:17px;font-weight:900}
+.apply p{font-size:13px;color:var(--muted);margin-bottom:12px;line-height:1.45}
+.apply .btn{display:block;text-align:center}
+.apply small{display:block;font-size:11.5px;color:var(--steel);margin-top:10px;line-height:1.4}
+
+section{padding:26px 0 30px;border-bottom:1px solid var(--ice-2)}
+section:last-of-type{border-bottom:0}
+.num{display:inline-flex;align-items:center;gap:10px;margin-bottom:12px}
+.num b{background:var(--ice-2);color:var(--blue-dk);font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;letter-spacing:.08em}
+h2{font-size:clamp(26px,3.6vw,33px);margin-bottom:14px}
+h3{font-size:19px;font-weight:800;margin:22px 0 8px}
+.lede{font-size:19px;line-height:1.55}
+.hl{font-weight:700;background:linear-gradient(transparent 62%,var(--sky) 62%)}
+.src{font-size:12.5px;color:var(--steel);font-weight:600;margin-top:10px}
+.src a{color:var(--steel)}
+.tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--ice-2);color:var(--blue-dk)}
+.tag.g{background:#e6f7ee;color:#17754a}
+.tag.a{background:#fff3df;color:#8a5a00}
+
+.box{padding:20px 22px;margin:18px 0}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+.fix{padding:16px 18px}
+.fix h4{margin:8px 0 6px;font-size:16px;font-weight:800;line-height:1.25}
+.fix p{font-size:14.5px;color:var(--muted);margin:0;line-height:1.5}
+
+/* concept checker */
+.tool{background:linear-gradient(180deg,var(--ice),#fff);padding:22px}
+.tool h4{margin:0 0 4px;font-size:18px;font-weight:900}
+.tool .hint{font-size:14px;color:var(--muted);margin-bottom:14px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font:inherit;font-size:14px;font-weight:700;padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--navy);cursor:pointer;transition:all .15s}
+.chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+.verdict{margin-top:14px;padding:14px 16px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:15px}
+.verdict b{display:block;font-size:17px;font-weight:900;margin-bottom:2px}
+.verdict.no b{color:#b4551a}.verdict.yes b{color:#17754a}
+
+/* watch list */
+.watch{display:grid;gap:10px;margin-top:16px}
+.w{padding:0;overflow:hidden}
+.w button{all:unset;box-sizing:border-box;width:100%;display:flex;gap:12px;align-items:center;padding:15px 18px;cursor:pointer;font-weight:800;font-size:16px;line-height:1.3}
+.w button:focus-visible,.chip:focus-visible,.btn:focus-visible,.frame:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.w button .tag{flex:none}
+.w button:after{content:"+";margin-left:auto;font-size:22px;font-weight:500;color:var(--blue);transition:transform .2s}
+.w.open button:after{transform:rotate(45deg)}
+.w .body{display:none;padding:0 18px 16px;font-size:15px;color:var(--muted)}
+.w.open .body{display:block}
+.w .body p{color:var(--muted);margin-bottom:8px}
+.w .body strong{color:var(--navy)}
+
+/* thread */
+.thread{padding:18px;background:var(--off)}
+.msg{display:flex;gap:12px;margin-bottom:12px}
+.av{width:36px;height:36px;border-radius:10px;background:var(--navy);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;flex:none}
+.av.b{background:var(--blue)}.av.c{background:var(--cyan)}.av.s{background:var(--steel)}
+.bub{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:14.5px;line-height:1.5;flex:1}
+.bub .who{font-weight:800;font-size:13px;display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;margin-bottom:3px}
+.bub .who span{font-weight:600;color:var(--steel);font-size:12px}
+.reply{opacity:0;transform:translateY(8px);transition:opacity .45s,transform .45s}
+.reply.show{opacity:1;transform:none}
+.thread-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+
+/* calc */
+.calc{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin-top:12px}
+.calc label{font-size:13px;font-weight:700;color:var(--muted);display:block}
+.calc input{width:100%;font:inherit;font-weight:700;font-size:16px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;margin-top:4px;color:var(--navy);background:#fff}
+.calc input:focus{outline:3px solid var(--sky);border-color:var(--blue)}
+.out{grid-column:1/-1;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+.out b{font-size:30px;font-weight:900;color:var(--blue);font-variant-numeric:tabular-nums}
+.out span{font-size:14px;color:var(--muted);line-height:1.4}
+
+/* posts */
+.post{display:block;padding:18px 20px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+.post:hover{transform:translateY(-2px);box-shadow:var(--shadow-lift)}
+.post h4{margin:8px 0 6px;font-size:17px;font-weight:800;line-height:1.25}
+.post p{font-size:14.5px;color:var(--muted);margin:0 0 8px;line-height:1.5}
+.post em{font-style:normal;font-weight:700;color:var(--blue-dk);font-size:13.5px}
+
+/* frames */
+.frames{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 0}
+.frame{font:inherit;text-align:left;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--navy)}
+.frame small{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--steel)}
+.frame b{font-size:15.5px;font-weight:800}
+.frame[aria-selected=true]{border-color:var(--blue);background:var(--ice)}
+.frame[aria-selected=true] small{color:var(--blue)}
+.frame-out{margin-top:10px;padding:14px 16px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:15px;color:var(--muted)}
+.quote{border-left:4px solid var(--blue);padding:4px 0 4px 16px;margin:16px 0;font-size:16px;color:var(--navy);font-weight:500}
+
+.video{display:flex;gap:16px;align-items:center;padding:18px 20px;margin:16px 0;text-decoration:none;color:inherit;background:linear-gradient(120deg,var(--navy),#243247);border-color:var(--navy)}
+.video b{display:block;color:#fff;font-size:17px;font-weight:800;line-height:1.25}
+.video small{color:#b9c8dd;font-size:13px}
+.playbtn{width:54px;height:54px;border-radius:50%;background:var(--blue);flex:none;display:grid;place-items:center;box-shadow:0 0 0 8px rgba(36,131,196,.25)}
+.playbtn:after{content:"";border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+
+/* challenge */
+.quiz{padding:24px;background:linear-gradient(180deg,var(--ice),#fff)}
+.qtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+.quiz.has-roi .qtop{padding-right:104px}
+.dots{display:flex;gap:6px}
+.dots i{width:28px;height:6px;border-radius:3px;background:var(--line)}
+.dots i.r{background:#2aa56b}.dots i.x{background:#e08a4a}.dots i.c{background:var(--blue)}
+.qscore{font-size:13px;font-weight:800;color:var(--steel)}
+.qctx{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.quiz h4{margin:6px 0 14px;font-size:20px;font-weight:900;line-height:1.25}
+.opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;font:inherit;font-size:15.5px;font-weight:600;line-height:1.4;color:var(--navy);background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:8px;cursor:pointer;transition:border-color .15s,transform .15s}
+.opt:hover:not(:disabled){border-color:var(--blue);transform:translateX(2px)}
+.opt:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+.opt span{flex:none;width:24px;height:24px;border-radius:6px;border:1.5px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--blue-dk)}
+.opt:disabled{cursor:default;opacity:.6}
+.opt.right{border-color:#2aa56b;background:#eefaf3;opacity:1}
+.opt.wrong{border-color:#e08a4a;background:#fff6ee;opacity:1}
+.reveal{margin-top:12px;padding:14px 16px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:15px;color:var(--muted)}
+.reveal b{display:block;color:var(--navy);font-size:16px;font-weight:900;margin-bottom:3px}
+.quiz .btn{margin-top:14px}
+.final{text-align:center;padding:10px 0}
+.final .big{font-size:56px;font-weight:900;color:var(--blue);line-height:1}
+.final h4{margin:10px 0 6px}
+.final p{color:var(--muted);max-width:480px;margin:0 auto 6px}
+.side{margin-top:14px;padding:18px;background:linear-gradient(180deg,var(--ice),#fff)}
+.side h4{margin:0 0 4px;font-size:16px;font-weight:900}
+.side p{font-size:13px;color:var(--muted);margin-bottom:10px;line-height:1.45}
+.side a{font-weight:800;font-size:14px}
+
+.nw{white-space:nowrap}
+.has-roi{position:relative;margin-top:84px}
+.roi-head{position:absolute;top:-58px;right:16px;width:84px;height:auto;pointer-events:none}
+.tool.has-roi>h4,.tool.has-roi>.hint{padding-right:104px}
+.quiz.has-roi .qctx,.quiz.has-roi>h4{padding-right:104px}
+.shot{margin:18px 0}
+.shot img{display:block;width:100%;height:auto;border-radius:var(--r-card);border:1px solid var(--line);box-shadow:var(--shadow-soft)}
+.shot video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r-card);border:1px solid var(--line);box-shadow:var(--shadow-soft);background:var(--ice)}
+.subframe{display:block;width:100%;height:350px;border:0;border-radius:10px;background:#fff}
+.shot figcaption{font-size:12.5px;color:var(--steel);font-weight:600;margin-top:8px}
+.chart{padding:20px 22px;margin-top:22px}
+.chart-h{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:12px}
+.chart-h h4{margin:8px 0 0;font-size:19px;font-weight:900;line-height:1.2}
+.chart-h img{width:92px;height:auto;margin:0 0 -6px}
+.bar-row{display:grid;grid-template-columns:minmax(0,210px) 1fr 40px;gap:12px;align-items:center;margin-bottom:8px;font-size:13.5px;color:var(--muted);font-weight:600;line-height:1.3}
+.bar{height:16px;background:var(--ice-2);border-radius:8px;overflow:hidden}
+.bar i{display:block;height:100%;min-width:6px;border-radius:8px;background:var(--steel)}
+.bar i.hot{background:var(--blue)}
+.bar-row b{font-size:15px;color:var(--navy);font-weight:900;text-align:right}
+.chart-note{font-size:14px;color:var(--muted);margin:12px 0 0}
+.clip-slot{display:flex;gap:16px;align-items:center;padding:18px 20px;margin-top:14px;border:2px dashed var(--line);border-radius:var(--r-card);background:var(--off)}
+.clip-slot b{display:block;font-size:16px;font-weight:800}
+.clip-slot small{color:var(--steel);font-size:13px}
+.clip-slot .playbtn{opacity:.45;box-shadow:none}
+.reel{display:grid;grid-template-columns:300px 1fr;gap:22px;align-items:center;margin:18px 0}
+.reel-frame{background:var(--navy);border-radius:var(--r-card);padding:8px 8px 10px;text-align:center;box-shadow:var(--shadow-lift)}
+.reel-frame iframe{display:block;width:100%;height:520px;border:0;border-radius:10px;background:#0f131a}
+.reel-frame a{display:inline-block;margin-top:8px;color:#cfe9f7;font-size:13px;font-weight:700}
+.lesson svg{display:block;width:120px;height:70px;margin-bottom:10px}
+.grid2.three{grid-template-columns:repeat(3,1fr)}
+.links{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--ice-2)}
+.links li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 2px;border-bottom:1px solid var(--ice-2)}
+.links a{font-weight:800;font-size:16px;text-decoration:none;color:var(--navy)}
+.links a:hover{color:var(--blue-dk);text-decoration:underline}
+.links span{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--steel);flex:none}
+.split{grid-column:1/-1;display:flex;height:14px;border-radius:7px;overflow:hidden;background:var(--ice-2)}
+.split i{display:block;height:100%;transition:width .25s}
+.s-cost,.k-cost{background:var(--steel)}.s-cpa,.k-cpa{background:var(--blue)}
+.split-key{grid-column:1/-1;display:flex;gap:16px;font-size:12.5px;font-weight:700;color:var(--muted);margin-top:-4px}
+.split-key i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+.subcard{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center;padding:24px 26px;background:linear-gradient(180deg,var(--ice),#fff)}
+.subcard>img{width:150px;height:auto}
+.subcard p{color:var(--muted);margin-bottom:12px}
+.subcard form{display:flex;gap:8px;flex-wrap:wrap}
+.subcard input{flex:1 1 220px;font:inherit;font-size:16px;font-weight:600;padding:11px 14px;border:1.5px solid var(--line);border-radius:var(--r-btn);color:var(--navy);background:#fff}
+.subcard input:focus{outline:3px solid var(--sky);border-color:var(--blue)}
+.submsg{font-size:14px;font-weight:700;margin-top:10px;min-height:20px;color:var(--muted)}
+.submsg.err{color:#b4551a}.submsg.ok{color:#17754a}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.mcta{display:none}
+@media (max-width:760px){
+  .mcta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--navy);color:#fff;font-size:14px;font-weight:700;line-height:1.25;box-shadow:0 -8px 24px -8px rgba(25,30,40,.35);transition:transform .25s}
+  .mcta.off{transform:translateY(110%)}
+  .mcta .btn{flex:none;padding:10px 20px}
+  footer{padding-bottom:84px}
+  .reel{grid-template-columns:1fr}
+  .reel-frame{max-width:320px;margin:0 auto}
+  .grid2.three{grid-template-columns:1fr}
+  .subcard{grid-template-columns:1fr;text-align:center}
+  .subcard>img{width:110px;margin:0 auto}
+  .subcard form{justify-content:center}
+  .bar-row{grid-template-columns:1fr 34px;gap:4px 10px}
+  .bar-row span{grid-column:1/-1}
+  .has-roi{margin-top:64px}
+  .roi-head{width:64px;top:-44px;right:10px}
+  .tool.has-roi>h4,.tool.has-roi>.hint,.quiz.has-roi .qctx,.quiz.has-roi .qtop,.quiz.has-roi>h4{padding-right:76px}
+}
+
+/* closing */
+.close{background:
+  linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/100% 52px,
+  linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/52px 100%,var(--navy);
+  color:#fff;text-align:center;padding:56px 20px;margin-top:20px}
+.close h2{color:#fff;max-width:720px;margin:0 auto 12px}
+.close p{color:#c5d3e6;max-width:600px;margin:0 auto 22px}
+.close small{display:block;margin-top:14px;color:#8ea2bf;font-size:13px}
+footer{text-align:center;font-size:12.5px;color:var(--steel);padding:22px 20px 34px}
+
+.fade{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+.fade.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.fade,.reply{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+@media (max-width:980px){
+  .layout{grid-template-columns:minmax(0,var(--letter))}
+  .rail{display:none}
+}
+@media (max-width:640px){
+  :host{font-size:16px}
+  .stats{grid-template-columns:1fr 1fr}
+  .grid2,.calc,.frames,.thread-meta{grid-template-columns:1fr}
+  .top .btn{padding:9px 12px;font-size:13px}
+}</style><div class="progress" id="progress"></div>
+
+<header class="hero">
+  <div class="wrap">
+    <div class="top">
+      <a class="mark" href="https://www.unicornmarketers.com/"><img src="https://files.leadconnectorhq.com/file/6b1833ca4077572081991644/ur-logo.png" alt="Unicorn Marketers" width="168"></a>
+      <span class="issue">Issue 01 · Dec 9, 2026</span>
+    </div>
+    <div class="hero-in">
+      <div class="eyebrow">The Unicorn Report</div>
+      <h1>Your Best Ads Are Dying Faster. <span>Here's What the Top 1% Are Doing About It.</span></h1>
+      <p class="sub">Every month we open the door to our private mastermind, where vetted top 1% ad operators trade what's working, what broke and what they're building. This is what they talked about.</p>
+      <div class="pills">
+        <div class="pill"><i></i>Field notes from live ad accounts</div>
+        <div class="pill"><i></i>Platform changes before they hit your CPA</div>
+        <div class="pill"><i></i>Playbooks you can run this week</div>
+      </div>
+      <a class="jump" href="#challenge">Think you know paid ads? Take the <span class="nw">5-question</span> challenge</a>
+    </div>
+  </div>
+</header>
+
+<div class="layout">
+<main>
+
+<section id="letter" class="fade">
+  <p class="lede">Twice a week on live calls, and every day in a private Slack channel, the top 1% of ad operators compare notes from real accounts. <span class="hl">This report is the best of what they shared in the last month.</span></p>
+  <p>Names of our marketers and their clients are removed. The lessons are not.</p>
+</section>
+
+<section id="signal" class="fade">
+  <div class="num"><b>01</b><span class="eyebrow">The Signal</span></div>
+  <h2>Proven winners are burning out, and "relaunch the old ad" stopped working</h2>
+  <p class="lede">The most active thread of the past month started with a simple observation: creative that used to run for a year is now fading in weeks.</p>
+  <p>One Unicorn manages a food subscription brand that had recycled the same video ads for a couple of years. They always came back strong. Over the last few months they work briefly or not at all. Another, on a real estate offer, watched three top ads with more than $50K in combined spend die at the same time, after close to a year of steady performance. Her CPA began climbing around the time Meta's latest Andromeda update rolled out, and Meta started flagging the account for low creative diversity.</p>
+  <p>Nobody in the room claimed certainty about the cause. What they did agree on is the job: <span class="hl">Meta now finds buyers through the ads you give it, so fewer distinct ads means a smaller pool of buyers.</span></p>
+
+  <h3>Four fixes our operators are running right now</h3>
+  <div class="grid2">
+    <div class="card fix"><span class="tag">Fix 1</span><h4>Name the buyer in the first line</h4><p>Keep the winning video. Rewrite the hook and copy to call out exactly who it's for. Vague ads now collect vague traffic.</p></div>
+    <div class="card fix"><span class="tag">Fix 2</span><h4>Recut the winners</h4><p>One operator had AI catalog his best videos, then spliced the strongest scenes into new sequences. Same proven footage, new ad as far as Meta is concerned.</p></div>
+    <div class="card fix"><span class="tag">Fix 3</span><h4>Fill the angles Meta says are missing</h4><p>Meta now shows a creative diversity readout inside the ad builder, with the angles it thinks your ad set lacks. Our operators are using it as a brief: one new ad for each gap, tested against a single upload.</p></div>
+    <div class="card fix"><span class="tag">Fix 4</span><h4>Turn organic formats into ads</h4><p>Formats already winning in the feed organically are being rebuilt as paid ads to widen the mix. Early results are positive.</p></div>
+  </div>
+
+  <div class="card tool has-roi">
+    <img class="roi-head" src="https://files.leadconnectorhq.com/file/6b1833ca472163a9ece54194/ur-roascoe-headset-gesturing.webp" alt="" loading="lazy">
+    <h4>Is it a new concept, or a new coat of paint?</h4>
+    <p class="hint">Think of the last "new" ad your team launched. Compared with your current winner, tap what changed.</p>
+    <div class="chips" id="chips">
+      <button class="chip" aria-pressed="false" data-k="1">A different person</button>
+      <button class="chip" aria-pressed="false" data-k="1">A different problem</button>
+      <button class="chip" aria-pressed="false" data-k="1">A different promise</button>
+      <button class="chip" aria-pressed="false" data-k="1">A different format</button>
+      <button class="chip" aria-pressed="false" data-k="0">Headline or color swap</button>
+    </div>
+    <div class="verdict" id="verdict" aria-live="polite"><b>Tap what changed</b>Meta judges your ads by how different they are, not how many you have.</div>
+  </div>
+  <p class="src">Related reading: <a href="https://www.unicornmarketers.com/blog/how-to-hire-a-meta-ads-expert">Hire for what Meta can't automate</a></p>
+</section>
+
+<section id="watch" class="fade">
+  <div class="num"><b>02</b><span class="eyebrow">Platform Watch</span></div>
+  <h2>Five changes our operators caught in live accounts</h2>
+  <p>None of these came from a press release. Each was flagged by a Unicorn inside a client account, then confirmed or challenged by others within hours.</p>
+  <div class="watch" id="watchlist">
+    <div class="card w open">
+      <button aria-expanded="true"><span class="tag a">Meta</span>Lead forms are being rejected for location and age questions</button>
+      <div class="body"><p><strong>What we saw:</strong> A home services rebate campaign had every ad on one form rejected, including exact copies of ads that were live and approved. A second review didn't help.</p><p><strong>The fix:</strong> Two Unicorns traced it to the form, not the creative. Zip code and "which city do you live in" questions are common triggers. Removing the city question got the ads approved the same day. Rephrase as a yes or no ("Do you live near X?") and replace the form on every ad that uses it.</p></div>
+    </div>
+    <div class="card w">
+      <button aria-expanded="false"><span class="tag a">Meta</span>Placement controls are turning into bids</button>
+      <div class="body"><p><strong>What we saw:</strong> In some accounts, excluding a placement now means setting a negative 100% bid on it instead of unchecking a box. Several operators see it on client accounts.</p><p><strong>What to do:</strong> No performance difference in early tests. Treat it as one more reason to review placements weekly.</p></div>
+    </div>
+    <div class="card w">
+      <button aria-expanded="false"><span class="tag a">Meta</span>Audience Network traffic is surging, and it doesn't convert</button>
+      <div class="body"><p><strong>What we saw:</strong> Across multiple accounts, Audience Network volume jumped. Click-through rates looked great. Sales did not move.</p><p><strong>What to do:</strong> If your CTR improved while conversions stayed flat, break results down by placement before you celebrate. One operator who normally runs all placements now excludes it by default.</p></div>
+    </div>
+    <div class="card w">
+      <button aria-expanded="false"><span class="tag g">Reddit</span>Cheap reach, weak return: a $10K test</button>
+      <div class="body"><p><strong>What we saw:</strong> About $10K through Reddit's automated campaigns in a month. Under 1x ROAS after scaling, but steady conversions and far cheaper CPMs than Meta. A second operator saw it fail on high-ticket furniture.</p><p><strong>What to do:</strong> Test it as a top-of-funnel channel with clear eyes, not as a ROAS engine. Targeting by subreddit and search keyword is the draw.</p></div>
+    </div>
+    <div class="card w">
+      <button aria-expanded="false"><span class="tag">Google</span>Performance Max: check where the money lands</button>
+      <div class="body"><p><strong>What we saw:</strong> Questions about new PMax betas led to a practical rule from one of our Google specialists.</p><p><strong>What to do:</strong> Use the channel performance view to confirm most spend lands in Search and Shopping. A second PMax campaign can push your evergreen one into less efficient networks.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="ask" class="fade">
+  <div class="num"><b>03</b><span class="eyebrow">Ask the Mastermind</span></div>
+  <h2>"Meta is crushing it. Google has spent $540 for zero leads."</h2>
+  <p>This is what the room looks like when one operator gets stuck. A Unicorn running ads for a residential roofing contractor posted this at 6:41 PM on a Monday. Watch how fast the answers came.</p>
+  <div class="card thread" id="thread">
+    <div class="msg"><div class="av">UM</div><div class="bub"><div class="who">Unicorn Marketer <span>Home services · 6:41 PM</span></div>Roofing client, $25K to $30K jobs. Meta is producing leads at about $100. Google Search is two weeks old: 57 clicks, zero leads. The same form that converts on Meta isn't converting from search. Gut check?</div></div>
+    <div class="msg reply"><div class="av b">G1</div><div class="bub"><div class="who">Unicorn · Google specialist <span>6:43 PM</span></div>Don't bid for clicks. Switch to maximizing conversions and give it three to five days before judging delivery.</div></div>
+    <div class="msg reply"><div class="av c">G2</div><div class="bub"><div class="who">Unicorn · Lead gen <span>6:53 PM</span></div>What search terms are you winning? Are they high intent?</div></div>
+    <div class="msg reply"><div class="av">UM</div><div class="bub"><div class="who">Unicorn Marketer <span>6:58 PM</span></div>That's the problem. Only about 2 of the 18 visible clicks were real buyers. The rest were DIY research and competitor names. We show up for the high-intent searches but barely get clicked.</div></div>
+    <div class="msg reply"><div class="av c">G2</div><div class="bub"><div class="who">Unicorn · Lead gen <span>7:00 PM</span></div>Then you're winning the junk and losing the searches that matter. Exact match only on high-intent terms. If search is too expensive in that market, try Performance Max with your best Meta creative.</div></div>
+    <div class="msg reply"><div class="av s">G3</div><div class="bub"><div class="who">Unicorn · Unit economics <span>Overnight</span></div>Run the landing page through Keyword Planner and see what Google thinks you sell. If the page's metadata is weak, Google can't match you to the right searches.</div></div>
+    <button class="btn" id="play">Play the thread</button>
+  </div>
+  <div class="thread-meta">
+    <div class="stat"><b>&lt;2 min</b><span>to the first reply</span></div>
+    <div class="stat"><b>20</b><span>replies in about 24 hours</span></div>
+    <div class="stat"><b>4</b><span>specialists weighed in</span></div>
+  </div>
+  <div class="card chart">
+    <div class="chart-h"><div><span class="tag">The diagnosis</span><h4>57 paid clicks. About 2 real buyers.</h4></div><img src="https://files.leadconnectorhq.com/file/6b1833cae2f2c92c59d09710/ur-roascoe-glasses-tablet-chart.webp" alt="" loading="lazy"></div>
+    <div class="bar-row"><span>Clicks paid for</span><div class="bar"><i style="width:100%"></i></div><b>57</b></div>
+    <div class="bar-row"><span>Clicks where Google showed the search</span><div class="bar"><i style="width:31.6%"></i></div><b>~18</b></div>
+    <div class="bar-row"><span>Clear buyers among those</span><div class="bar"><i class="hot" style="width:3.5%"></i></div><b>~2</b></div>
+    <p class="chart-note">The budget was winning research and DIY searches and losing the ones that end in a signed job. That is what the room spotted in under 20 minutes.</p>
+  </div>
+  <p style="margin-top:16px">The changes are in flight now. The point for you: <span class="hl">your account is never one person's best guess.</span></p>
+</section>
+
+<section id="wins" class="fade">
+  <div class="num"><b>04</b><span class="eyebrow">Wins from the Field</span></div>
+  <h2>Simple beat polished. Again.</h2>
+  <div class="grid2">
+    <div class="card fix"><span class="tag g">9.82x ROAS</span><h4>HVAC account, built from zero</h4><p>No history and no learnings to start from. After several rounds of testing, the plain creatives beat the polished ones. The other half of the win was outside the ad account: the client brought in stronger salespeople and close rates rose. Lead quality and close rate travel together.</p></div>
+    <div class="card fix"><span class="tag g">Back to profit</span><h4>A supplement page Meta kept restricting</h4><p>A compliance-restricted product reached positive ROAS on Meta with a custom landing page. What moved it: compliant copy, leading with ingredients, and treating "how to use it" as a clarity point instead of an afterthought.</p></div>
+    <div class="card fix"><span class="tag">Ad of the week</span><h4>Five colors on a rail, three words of copy</h4><p>The top performer for a merino apparel brand was a bundle ad with no model: five colors hanging on a rail and the line "Mix. Match. Save." It answers a new customer's first question, which is whether they can get more than one.</p></div>
+    <div class="card fix"><span class="tag">Client voice</span><h4>Four 5-star client reviews in three weeks</h4><p>Since October 30, four different Unicorns earned 5-star reviews from the businesses they work with.</p></div>
+  </div>
+  <div class="quote">The pattern across the HVAC account, the bundle ad and a teardown of one brand's static ads was the same: clarity and believability beat production value.</div>
+</section>
+
+<section id="desk" class="fade">
+  <div class="num"><b>05</b><span class="eyebrow">Max's Desk + The AI Lab</span></div>
+  <h2>A 1914 salt ad, and what the room built with AI this month</h2>
+  <p>Two things our co-founder Max Finn spent the month on: old ads that would still beat most of what runs today, and new tools that did not exist a year ago.</p>
+  <div class="reel">
+    <div class="reel-frame"><iframe src="https://www.instagram.com/reel/Df3qWNhgS8P/embed" title="Max Finn on the 1914 Morton Salt ad" loading="lazy" allowfullscreen scrolling="no"></iframe><a href="https://www.instagram.com/reel/Df3qWNhgS8P/">Watch on Instagram</a></div>
+    <div>
+      <span class="tag">1914</span>
+      <h3 style="margin-top:8px">Morton Salt: show it doing the thing</h3>
+      <p>A girl in the rain with salt pouring freely behind her. The picture makes the claim, so the copy underneath needs about a dozen words. The famous slogan was roughly the fifth attempt.</p>
+      <p><b>Your move:</b> Find one ad where you explain what the product does. Replace the explanation with footage of it happening.</p>
+    </div>
+  </div>
+  <div class="grid2">
+    <div class="card fix lesson"><svg viewBox="0 0 120 70" aria-hidden="true"><rect x="8" y="14" width="60" height="42" rx="6" fill="#e8f6ff" stroke="#cae8f2"/><text x="38" y="41" text-anchor="middle" font-size="13" font-weight="900" fill="#546787">50% OFF</text><line x1="14" y1="50" x2="62" y2="20" stroke="#2483c4" stroke-width="4" stroke-linecap="round"/><path d="M82 22l12-6 12 6 6 14-8 3v17H84V39l-8-3z" fill="#2483c4"/><path d="M94 16v40" stroke="#fff" stroke-width="2"/></svg><span class="tag">2011</span><h4>Patagonia: say what nobody else will</h4><p>While every brand shouted discounts, Patagonia ran an ad telling people not to buy its jacket. <b>Your move:</b> before your next promotional email, ask what you could say that a competitor could not.</p></div>
+    <div class="card fix lesson"><svg viewBox="0 0 120 70" aria-hidden="true"><rect x="6" y="8" width="108" height="54" rx="8" fill="#e8f6ff" stroke="#cae8f2"/><g fill="#abe5fa" stroke="#2483c4" stroke-width="1.5"><circle cx="22" cy="24" r="7"/><circle cx="42" cy="24" r="7"/><circle cx="62" cy="24" r="7"/><circle cx="82" cy="24" r="7"/><circle cx="102" cy="24" r="7"/><circle cx="22" cy="46" r="7"/><circle cx="62" cy="46" r="7"/><circle cx="82" cy="46" r="7"/><circle cx="102" cy="46" r="7"/></g><circle cx="42" cy="46" r="7" fill="none" stroke="#2483c4" stroke-width="1.5" stroke-dasharray="3 3"/></svg><span class="tag">1950s</span><h4>Bubble Wrap: change the buyer first</h4><p>It began as textured wallpaper and did not sell. The product never changed. The buyer did. <b>Your move:</b> write your best ad's first line three ways for three buyers and let the spend pick the market.</p></div>
+  </div>
+  <h3>Built with AI in the last month</h3>
+  <figure class="shot"><video controls playsinline preload="none" poster="https://files.leadconnectorhq.com/file/6b1833ca472163a9ece5419e/ur-mastermind-montage-poster.jpg" src="https://files.leadconnectorhq.com/file/6b1833bde2f2c92c59d09545/ur-mastermind-montage.mp4"></video><figcaption>From a live mastermind call: four Unicorn Marketers on what they built with AI this month. Under 2 minutes.</figcaption></figure>
+  <div class="grid2 three">
+    <div class="card fix"><span class="tag">Video</span><h4>A full sales video, edited with AI</h4><p>Max edited our new 10-minute VSL entirely with Claude, then cut six shorter ad versions the next day.</p></div>
+    <div class="card fix"><span class="tag">Automation</span><h4>Winners that multiply themselves</h4><p>One Unicorn's system flags a winning ad by its KPIs and rebuilds it in the formats it is missing. A human approves every output.</p></div>
+    <div class="card fix"><span class="tag">Recognition</span><h4>Meta asked a Unicorn for advice</h4><p>Meta's API team spent an hour interviewing one of our operators about the tools he built on top of Ads Manager.</p></div>
+  </div>
+  <div class="quote"><b>Max's rules for editing video with AI:</b> point the AI to the file instead of uploading it, test a new model on your own work before switching, and call out anything that looks fake.</div>
+  <p class="src">Source: <a href="https://www.instagram.com/maxfinn/">Max Finn on Instagram</a></p>
+</section>
+
+
+
+<section id="challenge" class="fade">
+  <div class="num"><b>06</b><span class="eyebrow">The Challenge</span></div>
+  <h2>Five calls every brand running ads has to make. Would you match the room?</h2>
+  <p>Each of these came up in the mastermind in the last month. Pick what you would do, then see what the top 1% said.</p>
+  <div class="card quiz has-roi" id="quiz" aria-live="polite"></div>
+</section>
+
+<section id="playbooks" class="fade">
+  <span class="eyebrow">Keep reading</span>
+  <h2 style="font-size:24px;margin-top:8px">Four playbooks from the blog</h2>
+  <ul class="links">
+    <li><a href="https://www.unicornmarketers.com/blog/how-to-hire-a-meta-ads-expert">Hire for the three jobs Meta can't automate</a><span>Hiring</span></li>
+    <li><a href="https://www.unicornmarketers.com/blog/google-ads-for-subscription-supplement-brands">Stop bidding to the first order</a><span>Google</span></li>
+    <li><a href="https://www.unicornmarketers.com/blog/how-to-hand-over-an-ad-account">The one-question ad account handover test</a><span>Operations</span></li>
+    <li><a href="https://www.unicornmarketers.com/blog/when-should-you-switch-ad-agencies">When to switch ad partners, and when to wait</a><span>Strategy</span></li>
+  </ul>
+  <div class="card tool" style="margin-top:18px">
+    <h4>One number every brand should know: your maximum CPA</h4>
+    <p class="hint">Judge every new customer against first-order math. Repeat purchases are upside, not permission to overpay.</p>
+    <div class="calc" id="calc">
+      <div><label for="c1">First-order revenue ($)</label><input id="c1" type="number" inputmode="decimal" min="0" value="45"></div>
+      <div><label for="c2">Product cost ($)</label><input id="c2" type="number" inputmode="decimal" min="0" value="10"></div>
+      <div><label for="c3">Shipping ($)</label><input id="c3" type="number" inputmode="decimal" min="0" value="5"></div>
+      <div><label for="c4">Fees and discounts ($)</label><input id="c4" type="number" inputmode="decimal" min="0" value="2"></div>
+      <div class="split" id="split" aria-hidden="true"><i class="s-cost"></i><i class="s-cpa"></i></div>
+      <div class="split-key"><span><i class="k-cost"></i>Costs</span><span><i class="k-cpa"></i>Room to buy a customer</span></div>
+      <div class="out"><span id="calcnote">The most you can pay to acquire a customer and break even on the first order.</span><b id="cpa">$28</b></div>
+    </div>
+  </div>
+</section>
+
+<section id="subscribe" class="fade">
+  <div class="card subcard">
+    <img src="https://files.leadconnectorhq.com/file/6b1833ca23d7e7372b4b3f86/ur-roascoe-hoodie-laptop-under-arm.webp" alt="Roi, the Unicorn Marketers mascot" loading="lazy">
+    <div>
+      <span class="eyebrow">Monthly</span>
+      <h2 style="font-size:26px;margin:6px 0 8px">Get the next issue</h2>
+      <p>One email a month with the best of the room. No filler.</p>
+      <iframe class="subframe" src="https://api.leadconnectorhq.com/widget/form/SfGbvY2ln1qt3M9fmsLq" title="Subscribe to The Unicorn Report" loading="lazy"></iframe>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<aside class="rail">
+  <nav class="card toc" id="toc" aria-label="In this issue">
+    <h4>In this issue</h4>
+    <a href="#signal"><b>01</b>The Signal: winners are burning out</a>
+    <a href="#watch"><b>02</b>Platform Watch</a>
+    <a href="#ask"><b>03</b>Ask the Mastermind</a>
+    <a href="#wins"><b>04</b>Wins from the Field</a>
+    <a href="#desk"><b>05</b>Max's Desk + The AI Lab</a>
+    <a href="#challenge"><b>06</b>The 5-question challenge</a>
+    <a href="#subscribe"><b>+</b>Get the next issue</a>
+  </nav>
+  <div class="card side">
+    <h4>Short on time?</h4>
+    <p>Five real situations from the room. See if you would make the same call as the top 1%.</p>
+    <a href="#challenge">Take the challenge</a>
+  </div>
+</aside>
+</div>
+
+<div class="close" id="apply">
+  <div class="eyebrow" style="color:var(--sky)">One operator. A room full of experts behind them.</div>
+  <h2 style="margin-top:12px">Everything above came from one month inside one Slack channel</h2>
+  <p>Every Unicorn Marketer works with that room behind them. If you want it working on your account, this is where to start.</p>
+  <a class="btn lg" href="https://www.unicornmarketers.com/">Apply to find your Unicorn</a>
+  <small>Ten questions, then a short call with Jeremy.</small>
+</div>
+<div class="mcta" id="mcta"><span>Want a top 1% operator on your ads?</span><a class="btn" href="https://www.unicornmarketers.com/">Apply</a></div>
+<footer>Look at you, scrolling champion. © 2026 Unicorn Marketers. Marketer and client names are withheld by design.</footer></template></div>
