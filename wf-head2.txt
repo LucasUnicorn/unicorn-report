@@ -1,0 +1,336 @@
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet"><meta name="description" content="Ads that ran for a year now fade in weeks. See the four fixes top 1% ad operators are running, plus platform changes caught in live ad accounts this month."><meta property="og:description" content="Ads that ran for a year now fade in weeks. See the four fixes top 1% ad operators are running, plus platform changes caught in live ad accounts this month."><meta property="og:type" content="article"><meta property="og:url" content="https://www.unicornmarketers.com/report/issue-01"><meta property="og:site_name" content="Unicorn Marketers"><meta property="og:image" content="https://files.leadconnectorhq.com/file/6b1851cc472163a9ece9ad50/ur-report-share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:description" content="Ads that ran for a year now fade in weeks. See the four fixes top 1% ad operators are running, plus platform changes caught in live ad accounts this month."><meta name="twitter:image" content="https://files.leadconnectorhq.com/file/6b1851cc472163a9ece9ad50/ur-report-share.jpg"><meta property="article:published_time" content="2026-12-09"><script type="application/ld+json">{"@context":"https://schema.org","@type":"Article","headline":"Your Best Ads Are Dying Faster. Here's What the Top 1% Are Doing About It.","description":"Ads that ran for a year now fade in weeks. See the four fixes top 1% ad operators are running, plus platform changes caught in live ad accounts this month.","image":["https://files.leadconnectorhq.com/file/6b1851cc472163a9ece9ad50/ur-report-share.jpg"],"datePublished":"2026-12-09","dateModified":"2026-12-09","author":{"@type":"Organization","name":"Unicorn Marketers","url":"https://www.unicornmarketers.com/","logo":{"@type":"ImageObject","url":"https://files.leadconnectorhq.com/file/6b1833ca4077572081991644/ur-logo.png"}},"publisher":{"@type":"Organization","name":"Unicorn Marketers","url":"https://www.unicornmarketers.com/","logo":{"@type":"ImageObject","url":"https://files.leadconnectorhq.com/file/6b1833ca4077572081991644/ur-logo.png"}},"mainEntityOfPage":{"@type":"WebPage","@id":"https://www.unicornmarketers.com/report/issue-01"},"isPartOf":{"@type":"Periodical","name":"The Unicorn Report"}}</script><script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Why are my best-performing Meta ads dying faster?","acceptedAnswer":{"@type":"Answer","text":"Operators in our mastermind are seeing creative that used to run for a year fade in weeks. Nobody claimed certainty about the cause, but the timing lines up with Meta's latest Andromeda update and with Meta flagging accounts for low creative diversity. Meta now finds buyers through the ads you give it, so fewer distinct ads means a smaller pool of buyers."}},{"@type":"Question","name":"How do you fix creative fatigue on Meta ads?","acceptedAnswer":{"@type":"Answer","text":"Our operators are running four fixes: name the buyer in the first line of a winning video, recut proven footage into new sequences, build one new ad for each angle Meta's creative diversity readout says is missing, and rebuild formats that already win organically as paid ads."}},{"@type":"Question","name":"Why are my Meta lead form ads being rejected?","acceptedAnswer":{"@type":"Answer","text":"In the accounts our operators reviewed, the cause was the form, not the creative. Zip code and \"which city do you live in\" questions are common triggers. Remove the city question or rephrase it as a yes or no question, then replace the form on every ad that uses it."}},{"@type":"Question","name":"Why did my click-through rate jump while sales stayed flat?","acceptedAnswer":{"@type":"Answer","text":"Several operators traced it to a surge in Audience Network traffic, which inflates click-through rate and does not convert. Break results down by placement before you celebrate. One operator who normally runs all placements now excludes Audience Network by default."}},{"@type":"Question","name":"Are Reddit ads worth testing?","acceptedAnswer":{"@type":"Answer","text":"One operator put about $10K through Reddit's automated campaigns in a month. Return was under 1x ROAS after scaling, with steady conversions and far cheaper CPMs than Meta. Treat Reddit as a top-of-funnel channel, not as a ROAS engine."}},{"@type":"Question","name":"Why is Google Search getting clicks but no leads?","acceptedAnswer":{"@type":"Answer","text":"In one roofing account, 57 paid clicks included only about 2 clear buyers. The budget was winning research and DIY searches and losing the high-intent ones. The room's advice: bid to maximize conversions instead of clicks, use exact match on high-intent terms, and check what Google thinks the landing page sells."}},{"@type":"Question","name":"What is The Unicorn Report?","acceptedAnswer":{"@type":"Answer","text":"The Unicorn Report is a free monthly report from Unicorn Marketers. It shares the best of what our private mastermind of vetted paid media operators discussed in the last month, with marketer and client names removed."}}]}</script><style>#ur,#ur :where(*:not(svg *)),#ur *::before,#ur *::after{all:revert}
+#ur{display:block}
+#ur .mark img{width:168px;height:auto}
+#ur{--navy:#191e28; --steel:#546787; --muted:#4d5b72; --blue:#2483c4; --blue-dk:#1c6ea8; --cyan:#00ACE9; --white:#fff; --off:#f9f9f9; --ice:#f0fbff; --ice-2:#e8f6ff; --line:#cae8f2; --sky:#abe5fa; --r-card:16px; --r-btn:6px; --shadow-soft:0 1px 2px rgba(25,30,40,.04),0 12px 32px -12px rgba(25,30,40,.14); --shadow-lift:0 2px 4px rgba(25,30,40,.05),0 28px 60px -24px rgba(25,30,40,.28); --letter:700px; --rail:320px;}
+#ur *{box-sizing:border-box}
+#ur{margin:0;font-family:Gotham,Montserrat,Arial,sans-serif;color:var(--navy);background:#fff;font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+#ur a{color:var(--blue-dk)}
+#ur h1,#ur h2,#ur h3{font-weight:900;line-height:1.12;letter-spacing:-.01em;margin:0;text-wrap:balance}
+#ur p{margin:0 0 16px;color:var(--navy)}
+#ur .progress{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--blue),var(--cyan));z-index:50}
+#ur .hero{background: linear-gradient(rgba(36,131,196,.06) 1px,transparent 1px) 0 0/100% 52px, linear-gradient(90deg,rgba(36,131,196,.06) 1px,transparent 1px) 0 0/52px 100%, linear-gradient(180deg,#c9edfb 0%,#e8f6ff 55%,#fff 100%); padding:22px 20px 40px}
+#ur .wrap{max-width:1080px;margin:0 auto}
+#ur .top{display:flex;justify-content:space-between;align-items:center;margin-bottom:38px}
+#ur .mark{font-weight:900;font-size:21px;letter-spacing:.04em;line-height:1;color:var(--navy);text-decoration:none}
+#ur .mark img{display:block;height:auto}
+#ur .issue{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--steel)}
+#ur .jump{display:inline-block;margin-top:22px;font-weight:800;font-size:15px;color:var(--blue-dk);text-decoration:none;border-bottom:2px solid var(--sky);padding-bottom:2px}
+#ur .jump:hover{border-color:var(--blue)}
+#ur .btn{display:inline-block;background:var(--blue);color:#fff;font-weight:700;font-size:14px;padding:11px 18px;border-radius:var(--r-btn);text-decoration:none;border:0;cursor:pointer;font-family:inherit;transition:background .15s,transform .15s}
+#ur .btn:hover{background:var(--blue-dk);transform:translateY(-1px)}
+#ur .btn.lg{font-size:16px;padding:15px 26px}
+#ur .eyebrow{font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:var(--blue)}
+#ur .hero-in{text-align:center;max-width:860px;margin:0 auto}
+#ur .hero h1{font-size:clamp(32px,5.2vw,50px);margin:14px 0 18px}
+#ur .hero h1 span{color:var(--blue)}
+#ur .hero .sub{font-size:19px;color:var(--muted);max-width:640px;margin:0 auto 24px}
+#ur .pills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+#ur .pill{background:#fff;border:1px solid var(--line);border-radius:999px;padding:8px 16px 8px 10px;font-size:13px;font-weight:700;display:flex;align-items:center;gap:8px;box-shadow:var(--shadow-soft)}
+#ur .pill i{width:20px;height:20px;border-radius:50%;background:var(--blue);display:grid;place-items:center;flex:none}
+#ur .pill i:after{content:"";width:8px;height:4px;border-left:2px solid #fff;border-bottom:2px solid #fff;transform:rotate(-45deg) translateY(-1px)}
+#ur .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;max-width:860px;margin:34px auto 0}
+#ur .stat{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);padding:16px 18px;text-align:left;box-shadow:var(--shadow-soft)}
+#ur .stat b{display:block;font-size:30px;font-weight:900;color:var(--blue);line-height:1.1}
+#ur .stat span{font-size:13px;color:var(--muted);line-height:1.35;display:block;margin-top:4px}
+#ur .layout{display:grid;grid-template-columns:minmax(0,var(--letter)) var(--rail);gap:44px;justify-content:center;padding:36px 20px 20px}
+#ur .rail{position:sticky;top:24px;align-self:start}
+#ur .card{background:#fff;border:1px solid var(--line);border-radius:var(--r-card);box-shadow:var(--shadow-soft)}
+#ur .toc{padding:18px 18px 12px}
+#ur .toc h4{margin:0 0 10px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:800}
+#ur .toc a{display:flex;gap:10px;align-items:baseline;padding:7px 8px;border-radius:8px;text-decoration:none;color:var(--muted);font-size:14px;font-weight:600;line-height:1.3}
+#ur .toc a b{font-weight:800;color:var(--steel);font-size:11px;width:18px;flex:none}
+#ur .toc a.on{background:var(--ice);color:var(--navy)}
+#ur .toc a.on b{color:var(--blue)}
+#ur .apply{margin-top:14px;padding:18px;background:linear-gradient(180deg,var(--ice),#fff)}
+#ur .apply h4{margin:0 0 4px;font-size:17px;font-weight:900}
+#ur .apply p{font-size:13px;color:var(--muted);margin-bottom:12px;line-height:1.45}
+#ur .apply .btn{display:block;text-align:center}
+#ur .apply small{display:block;font-size:11.5px;color:var(--steel);margin-top:10px;line-height:1.4}
+#ur section{padding:26px 0 30px;border-bottom:1px solid var(--ice-2)}
+#ur section:last-of-type{border-bottom:0}
+#ur .num{display:inline-flex;align-items:center;gap:10px;margin-bottom:12px}
+#ur .num b{background:var(--ice-2);color:var(--blue-dk);font-size:12px;font-weight:800;padding:4px 10px;border-radius:999px;letter-spacing:.08em}
+#ur h2{font-size:clamp(26px,3.6vw,33px);margin-bottom:14px}
+#ur h3{font-size:19px;font-weight:800;margin:22px 0 8px}
+#ur .lede{font-size:19px;line-height:1.55}
+#ur .hl{font-weight:700;background:linear-gradient(transparent 62%,var(--sky) 62%)}
+#ur .src{font-size:12.5px;color:var(--steel);font-weight:600;margin-top:10px}
+#ur .src a{color:var(--steel)}
+#ur .tag{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;padding:3px 9px;border-radius:999px;background:var(--ice-2);color:var(--blue-dk)}
+#ur .tag.g{background:#e6f7ee;color:#17754a}
+#ur .tag.a{background:#fff3df;color:#8a5a00}
+#ur .box{padding:20px 22px;margin:18px 0}
+#ur .grid2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:16px 0}
+#ur .fix{padding:16px 18px}
+#ur .fix h4{margin:8px 0 6px;font-size:16px;font-weight:800;line-height:1.25}
+#ur .fix p{font-size:14.5px;color:var(--muted);margin:0;line-height:1.5}
+#ur .tool{background:linear-gradient(180deg,var(--ice),#fff);padding:22px}
+#ur .tool h4{margin:0 0 4px;font-size:18px;font-weight:900}
+#ur .tool .hint{font-size:14px;color:var(--muted);margin-bottom:14px}
+#ur .chips{display:flex;flex-wrap:wrap;gap:8px}
+#ur .chip{font:inherit;font-size:14px;font-weight:700;padding:10px 14px;border-radius:10px;border:1.5px solid var(--line);background:#fff;color:var(--navy);cursor:pointer;transition:all .15s}
+#ur .chip[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+#ur .verdict{margin-top:14px;padding:14px 16px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:15px}
+#ur .verdict b{display:block;font-size:17px;font-weight:900;margin-bottom:2px}
+#ur .verdict.no b{color:#b4551a}
+#ur .verdict.yes b{color:#17754a}
+#ur .watch{display:grid;gap:10px;margin-top:16px}
+#ur .w{padding:0;overflow:hidden}
+#ur .w button{all:unset;box-sizing:border-box;width:100%;display:flex;gap:12px;align-items:center;padding:15px 18px;cursor:pointer;font-weight:800;font-size:16px;line-height:1.3}
+#ur .w button:focus-visible,#ur .chip:focus-visible,#ur .btn:focus-visible,#ur .frame:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+#ur .w button .tag{flex:none}
+#ur .w button:after{content:"+";margin-left:auto;font-size:22px;font-weight:500;color:var(--blue);transition:transform .2s}
+#ur .w.open button:after{transform:rotate(45deg)}
+#ur .w .body{display:none;padding:0 18px 16px;font-size:15px;color:var(--muted)}
+#ur .w.open .body{display:block}
+#ur .w .body p{color:var(--muted);margin-bottom:8px}
+#ur .w .body strong{color:var(--navy)}
+#ur .thread{padding:18px;background:var(--off)}
+#ur .msg{display:flex;gap:12px;margin-bottom:12px}
+#ur .av{width:36px;height:36px;border-radius:10px;background:var(--navy);color:#fff;font-size:12px;font-weight:800;display:grid;place-items:center;flex:none}
+#ur .av.b{background:var(--blue)}
+#ur .av.c{background:var(--cyan)}
+#ur .av.s{background:var(--steel)}
+#ur .bub{background:#fff;border:1px solid var(--line);border-radius:12px;padding:11px 14px;font-size:14.5px;line-height:1.5;flex:1}
+#ur .bub .who{font-weight:800;font-size:13px;display:flex;flex-wrap:wrap;gap:2px 8px;align-items:baseline;margin-bottom:3px}
+#ur .bub .who span{font-weight:600;color:var(--steel);font-size:12px}
+#ur .reply{opacity:0;transform:translateY(8px);transition:opacity .45s,transform .45s}
+#ur .reply.show{opacity:1;transform:none}
+#ur .thread-meta{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:14px}
+#ur .calc{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px;margin-top:12px}
+#ur .calc label{font-size:13px;font-weight:700;color:var(--muted);display:block}
+#ur .calc input{width:100%;font:inherit;font-weight:700;font-size:16px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;margin-top:4px;color:var(--navy);background:#fff}
+#ur .calc input:focus{outline:3px solid var(--sky);border-color:var(--blue)}
+#ur .out{grid-column:1/-1;background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:flex;justify-content:space-between;align-items:center;gap:12px}
+#ur .out b{font-size:30px;font-weight:900;color:var(--blue);font-variant-numeric:tabular-nums}
+#ur .out span{font-size:14px;color:var(--muted);line-height:1.4}
+#ur .post{display:block;padding:18px 20px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+#ur .post:hover{transform:translateY(-2px);box-shadow:var(--shadow-lift)}
+#ur .post h4{margin:8px 0 6px;font-size:17px;font-weight:800;line-height:1.25}
+#ur .post p{font-size:14.5px;color:var(--muted);margin:0 0 8px;line-height:1.5}
+#ur .post em{font-style:normal;font-weight:700;color:var(--blue-dk);font-size:13.5px}
+#ur .frames{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin:14px 0 0}
+#ur .frame{font:inherit;text-align:left;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:#fff;cursor:pointer;color:var(--navy)}
+#ur .frame small{display:block;font-size:11px;font-weight:800;letter-spacing:.1em;color:var(--steel)}
+#ur .frame b{font-size:15.5px;font-weight:800}
+#ur .frame[aria-selected=true]{border-color:var(--blue);background:var(--ice)}
+#ur .frame[aria-selected=true] small{color:var(--blue)}
+#ur .frame-out{margin-top:10px;padding:14px 16px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:15px;color:var(--muted)}
+#ur .quote{border-left:4px solid var(--blue);padding:4px 0 4px 16px;margin:16px 0;font-size:16px;color:var(--navy);font-weight:500}
+#ur .video{display:flex;gap:16px;align-items:center;padding:18px 20px;margin:16px 0;text-decoration:none;color:inherit;background:linear-gradient(120deg,var(--navy),#243247);border-color:var(--navy)}
+#ur .video b{display:block;color:#fff;font-size:17px;font-weight:800;line-height:1.25}
+#ur .video small{color:#b9c8dd;font-size:13px}
+#ur .playbtn{width:54px;height:54px;border-radius:50%;background:var(--blue);flex:none;display:grid;place-items:center;box-shadow:0 0 0 8px rgba(36,131,196,.25)}
+#ur .playbtn:after{content:"";border-left:16px solid #fff;border-top:10px solid transparent;border-bottom:10px solid transparent;margin-left:4px}
+#ur .quiz{padding:24px;background:linear-gradient(180deg,var(--ice),#fff)}
+#ur .qtop{display:flex;justify-content:space-between;align-items:center;margin-bottom:14px}
+#ur .quiz.has-roi .qtop{padding-right:104px}
+#ur .dots{display:flex;gap:6px}
+#ur .dots i{width:28px;height:6px;border-radius:3px;background:var(--line)}
+#ur .dots i.r{background:#2aa56b}
+#ur .dots i.x{background:#e08a4a}
+#ur .dots i.c{background:var(--blue)}
+#ur .qscore{font-size:13px;font-weight:800;color:var(--steel)}
+#ur .qctx{font-size:12px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+#ur .quiz h4{margin:6px 0 14px;font-size:20px;font-weight:900;line-height:1.25}
+#ur .opt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;font:inherit;font-size:15.5px;font-weight:600;line-height:1.4;color:var(--navy);background:#fff;border:1.5px solid var(--line);border-radius:12px;padding:13px 14px;margin-bottom:8px;cursor:pointer;transition:border-color .15s,transform .15s}
+#ur .opt:hover:not(:disabled){border-color:var(--blue);transform:translateX(2px)}
+#ur .opt:focus-visible{outline:3px solid var(--sky);outline-offset:2px}
+#ur .opt span{flex:none;width:24px;height:24px;border-radius:6px;border:1.5px solid var(--line);display:grid;place-items:center;font-size:12px;font-weight:800;color:var(--blue-dk)}
+#ur .opt:disabled{cursor:default;opacity:.6}
+#ur .opt.right{border-color:#2aa56b;background:#eefaf3;opacity:1}
+#ur .opt.wrong{border-color:#e08a4a;background:#fff6ee;opacity:1}
+#ur .reveal{margin-top:12px;padding:14px 16px;border-radius:12px;background:#fff;border:1px solid var(--line);font-size:15px;color:var(--muted)}
+#ur .reveal b{display:block;color:var(--navy);font-size:16px;font-weight:900;margin-bottom:3px}
+#ur .quiz .btn{margin-top:14px}
+#ur .final{text-align:center;padding:10px 0}
+#ur .final .big{font-size:56px;font-weight:900;color:var(--blue);line-height:1}
+#ur .final h4{margin:10px 0 6px}
+#ur .final p{color:var(--muted);max-width:480px;margin:0 auto 6px}
+#ur .side{margin-top:14px;padding:18px;background:linear-gradient(180deg,var(--ice),#fff)}
+#ur .side h4{margin:0 0 4px;font-size:16px;font-weight:900}
+#ur .side p{font-size:13px;color:var(--muted);margin-bottom:10px;line-height:1.45}
+#ur .side a{font-weight:800;font-size:14px}
+#ur .nw{white-space:nowrap}
+#ur .has-roi{position:relative;margin-top:84px}
+#ur .roi-head{position:absolute;top:-58px;right:16px;width:84px;height:auto;pointer-events:none}
+#ur .tool.has-roi>h4,#ur .tool.has-roi>.hint{padding-right:104px}
+#ur .quiz.has-roi .qctx,#ur .quiz.has-roi>h4{padding-right:104px}
+#ur .shot{margin:18px 0}
+#ur .shot img{display:block;width:100%;height:auto;border-radius:var(--r-card);border:1px solid var(--line);box-shadow:var(--shadow-soft)}
+#ur .shot video{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:var(--r-card);border:1px solid var(--line);box-shadow:var(--shadow-soft);background:var(--ice)}
+#ur .subframe{display:block;width:100%;height:310px;border:0;background:transparent}
+#ur .shot figcaption{font-size:12.5px;color:var(--steel);font-weight:600;margin-top:8px}
+#ur .chart{padding:20px 22px;margin-top:22px}
+#ur .chart-h{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:12px}
+#ur .chart-h h4{margin:8px 0 0;font-size:19px;font-weight:900;line-height:1.2}
+#ur .chart-h img{width:92px;height:auto;margin:0 0 -6px}
+#ur .bar-row{display:grid;grid-template-columns:minmax(0,210px) 1fr 40px;gap:12px;align-items:center;margin-bottom:8px;font-size:13.5px;color:var(--muted);font-weight:600;line-height:1.3}
+#ur .bar{height:16px;background:var(--ice-2);border-radius:8px;overflow:hidden}
+#ur .bar i{display:block;height:100%;min-width:6px;border-radius:8px;background:var(--steel)}
+#ur .bar i.hot{background:var(--blue)}
+#ur .bar-row b{font-size:15px;color:var(--navy);font-weight:900;text-align:right}
+#ur .chart-note{font-size:14px;color:var(--muted);margin:12px 0 0}
+#ur .clip-slot{display:flex;gap:16px;align-items:center;padding:18px 20px;margin-top:14px;border:2px dashed var(--line);border-radius:var(--r-card);background:var(--off)}
+#ur .clip-slot b{display:block;font-size:16px;font-weight:800}
+#ur .clip-slot small{color:var(--steel);font-size:13px}
+#ur .clip-slot .playbtn{opacity:.45;box-shadow:none}
+#ur .reel{display:grid;grid-template-columns:300px 1fr;gap:22px;align-items:center;margin:18px 0}
+#ur .reel-frame{background:var(--navy);border-radius:var(--r-card);padding:8px 8px 10px;text-align:center;box-shadow:var(--shadow-lift)}
+#ur .reel-frame iframe{display:block;width:100%;height:520px;border:0;border-radius:10px;background:#0f131a}
+#ur .reel-frame a{display:inline-block;margin-top:8px;color:#cfe9f7;font-size:13px;font-weight:700}
+#ur .lesson svg{display:block;width:120px;height:70px;margin-bottom:10px}
+#ur .grid2.three{grid-template-columns:repeat(3,1fr)}
+#ur .links{list-style:none;margin:14px 0 0;padding:0;border-top:1px solid var(--ice-2)}
+#ur .links li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:13px 2px;border-bottom:1px solid var(--ice-2)}
+#ur .links a{font-weight:800;font-size:16px;text-decoration:none;color:var(--navy)}
+#ur .links a:hover{color:var(--blue-dk);text-decoration:underline}
+#ur .links span{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:var(--steel);flex:none}
+#ur .split{grid-column:1/-1;display:flex;height:14px;border-radius:7px;overflow:hidden;background:var(--ice-2)}
+#ur .split i{display:block;height:100%;transition:width .25s}
+#ur .s-cost,#ur .k-cost{background:var(--steel)}
+#ur .s-cpa,#ur .k-cpa{background:var(--blue)}
+#ur .split-key{grid-column:1/-1;display:flex;gap:16px;font-size:12.5px;font-weight:700;color:var(--muted);margin-top:-4px}
+#ur .split-key i{display:inline-block;width:10px;height:10px;border-radius:3px;margin-right:6px}
+#ur .subcard{display:grid;grid-template-columns:150px 1fr;gap:22px;align-items:center;padding:24px 26px;background:linear-gradient(180deg,var(--ice),#fff)}
+#ur .subcard>img{width:150px;height:auto}
+#ur .subcard p{color:var(--muted);margin-bottom:12px}
+#ur .subcard form{display:flex;gap:8px;flex-wrap:wrap}
+#ur .subcard input{flex:1 1 220px;font:inherit;font-size:16px;font-weight:600;padding:11px 14px;border:1.5px solid var(--line);border-radius:var(--r-btn);color:var(--navy);background:#fff}
+#ur .subcard input:focus{outline:3px solid var(--sky);border-color:var(--blue)}
+#ur .submsg{font-size:14px;font-weight:700;margin-top:10px;min-height:20px;color:var(--muted)}
+#ur .submsg.err{color:#b4551a}
+#ur .submsg.ok{color:#17754a}
+#ur .vh{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+#ur .mcta{display:none}
+@media (max-width:760px){#ur .mcta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:40;align-items:center;justify-content:space-between;gap:12px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--navy);color:#fff;font-size:14px;font-weight:700;line-height:1.25;box-shadow:0 -8px 24px -8px rgba(25,30,40,.35);transition:transform .25s}
+#ur .mcta.off{transform:translateY(110%)}
+#ur .mcta .btn{flex:none;padding:10px 20px}
+#ur footer{padding-bottom:84px}
+#ur .reel{grid-template-columns:1fr}
+#ur .reel-frame{max-width:320px;margin:0 auto}
+#ur .grid2.three{grid-template-columns:1fr}
+#ur .subcard{grid-template-columns:1fr;text-align:center}
+#ur .subcard>img{width:110px;margin:0 auto}
+#ur .subcard form{justify-content:center}
+#ur .bar-row{grid-template-columns:1fr 34px;gap:4px 10px}
+#ur .bar-row span{grid-column:1/-1}
+#ur .has-roi{margin-top:64px}
+#ur .roi-head{width:64px;top:-44px;right:10px}
+#ur .tool.has-roi>h4,#ur .tool.has-roi>.hint,#ur .quiz.has-roi .qctx,#ur .quiz.has-roi .qtop,#ur .quiz.has-roi>h4{padding-right:76px}}
+#ur .close{background: linear-gradient(rgba(255,255,255,.05) 1px,transparent 1px) 0 0/100% 52px, linear-gradient(90deg,rgba(255,255,255,.05) 1px,transparent 1px) 0 0/52px 100%,var(--navy); color:#fff;text-align:center;padding:56px 20px;margin-top:20px}
+#ur .close h2{color:#fff;max-width:720px;margin:0 auto 12px}
+#ur .close p{color:#c5d3e6;max-width:600px;margin:0 auto 22px}
+#ur .close small{display:block;margin-top:14px;color:#8ea2bf;font-size:13px}
+#ur footer{text-align:center;font-size:12.5px;color:var(--steel);padding:22px 20px 34px}
+#ur .fade{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}
+#ur .fade.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){#ur .fade,#ur .reply{opacity:1;transform:none;transition:none}}
+@media (max-width:980px){#ur .layout{grid-template-columns:minmax(0,var(--letter))}
+#ur .rail{display:none}}
+@media (max-width:640px){#ur{font-size:16px}
+#ur .stats{grid-template-columns:1fr 1fr}
+#ur .grid2,#ur .calc,#ur .frames,#ur .thread-meta{grid-template-columns:1fr}
+#ur .top .btn{padding:9px 12px;font-size:13px}}
+#ur .byline{font-size:14px;color:var(--steel);font-weight:600;margin:0}
+#ur .faq{padding:20px 22px;margin-top:14px}
+#ur .faq h3{font-size:18px;margin:0 0 8px}
+#ur .faq p{margin:0;font-size:16px;color:var(--muted)}</style><script>document.addEventListener('DOMContentLoaded',function(){(function(){
+  var R=document.getElementById('ur');if(!R)return;var $=function(s,r){return (r||R).querySelector(s)}, $$=function(s,r){return [].slice.call((r||R).querySelectorAll(s))};R.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="#"]');if(!a)return;var t=document.getElementById(a.getAttribute('href').slice(1));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}});
+
+  // reading progress
+  var bar=$('#progress');
+  function prog(){var h=document.documentElement;var max=h.scrollHeight-h.clientHeight;bar.style.width=(max>0?(h.scrollTop||document.body.scrollTop)/max*100:0)+'%'}
+  addEventListener('scroll',prog,{passive:true});prog();
+
+  // fade in + toc highlight
+  var links=$$('#toc a');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in')}})},{threshold:.08});
+    $$('.fade').forEach(function(el){io.observe(el)});
+    var spy=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+e.target.id)})}})},{rootMargin:'-30% 0px -60% 0px'});
+    $$('main section[id]').forEach(function(s){spy.observe(s)});
+  } else { $$('.fade').forEach(function(el){el.classList.add('in')}) }
+
+  // concept checker
+  var v=$('#verdict');
+  $$('#chips .chip').forEach(function(c){c.addEventListener('click',function(){
+    c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')==='true'?'false':'true');
+    var on=$$('#chips .chip[aria-pressed=true]');
+    var real=on.filter(function(x){return x.dataset.k==='1'}).length;
+    if(!on.length){v.className='verdict';v.innerHTML='<b>Tap what changed</b>Meta judges your ads by how different they are, not how many you have.'}
+    else if(real===0){v.className='verdict no';v.innerHTML="<b>That's an iteration, not a concept.</b>A new headline or color on a past winner gives Meta nothing new to find buyers with. It will fatigue on the same schedule as the original."}
+    else if(real===1){v.className='verdict yes';v.innerHTML='<b>New concept.</b>One real change is enough to count. Our operators aim to ship new concepts like this every week.'}
+    else{v.className='verdict yes';v.innerHTML='<b>New concept, and a bold one.</b>'+real+' things changed at once. Great for reach. If it wins, test each change on its own so you know which one did the work.'}
+  })});
+
+  // accordion
+  $$('#watchlist .w button').forEach(function(b){b.addEventListener('click',function(){
+    var w=b.parentNode,open=w.classList.toggle('open');b.setAttribute('aria-expanded',open)})});
+
+  // thread playback
+  var replies=$$('#thread .reply'),play=$('#play'),timers=[];
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches;
+  function run(){
+    timers.forEach(clearTimeout);timers=[];
+    replies.forEach(function(r){r.classList.remove('show')});
+    play.textContent='Playing...';play.disabled=true;
+    replies.forEach(function(r,i){timers.push(setTimeout(function(){r.classList.add('show');if(i===replies.length-1){play.textContent='Replay';play.disabled=false}},reduce?0:700*(i+1)))});
+  }
+  play.addEventListener('click',run);
+  if('IntersectionObserver' in window){var once=new IntersectionObserver(function(es){if(es[0].isIntersecting){once.disconnect();run()}},{threshold:.35});once.observe($('#thread'))}
+  else{replies.forEach(function(r){r.classList.add('show')});play.textContent='Replay'}
+
+  // calculator
+  var ids=['c1','c2','c3','c4'].map(function(i){return $('#'+i)});
+  function calc(){
+    var n=ids.map(function(i){var x=parseFloat(i.value);return isFinite(x)&&x>0?x:0});
+    var r=n[0]-n[1]-n[2]-n[3];
+    $('#cpa').textContent=(r<0?'-$':'$')+Math.abs(r).toFixed(r%1?2:0);
+    $('#calcnote').textContent=r<=0?'There is no room to buy a customer on the first order. Fix margin or offer before you spend on ads.':'The most you can pay to acquire a customer and break even on the first order.';
+  }
+  ids.forEach(function(i){i.addEventListener('input',calc)});calc();
+
+  // challenge
+  var Q=[
+   {c:'Creative',q:'Your best ad ran profitably for a year. Now it has stopped working. What do you do?',o:['Pause it for a few weeks, then relaunch it','Keep it running and raise the budget','Brief new concepts aimed at new buyers'],a:2,w:'Across several accounts in the room, relaunched winners now work briefly or not at all. What is working: new concepts that name the buyer in the first line, recut footage and fresh formats.'},
+   {c:'Reporting',q:'Your weekly report shows click-through rate jumping. Sales are flat. What do you ask first?',o:['Can we scale while clicks are cheap?','Where are our ads actually showing?','Should we change the offer?'],a:1,w:'Several operators saw one low-quality placement surge across accounts. It inflates click-through rate and does not convert. Check where the ads ran before you celebrate.'},
+   {c:'Creative',q:'You have budget for one new ad this week. Which do you bet on?',o:['A polished, studio-quality brand video','A plain ad that states the offer clearly','Whichever one the team likes most'],a:1,w:'On an account that reached 9.82x ROAS, the plain creatives beat the polished ones after several rounds of testing. An apparel ad of the week was five colors on a rail and three words. Clarity keeps beating polish.'},
+   {c:'Sales',q:'Your ads bring in leads at a fair cost and they look qualified. Revenue is not following. Where do you look?',o:['Tighten the ad targeting','At who is following up and closing','Shorten the lead form'],a:1,w:'On one home services account the answer was outside the ad account. The client brought in stronger salespeople, close rates rose, and the account reached 9.82x ROAS.'},
+   {c:'Pricing',q:'You sell a premium product at $110 and your ads are losing money. What do you fix first?',o:['Run more ads','The product page, and the target you judge ads by','Add a discount code'],a:1,w:'The room found a product page that did not justify the price. Their advice: rebuild it to premium-brand standard, reset the target around lifetime value and a realistic cost per customer, and test gift sets.'}
+  ];
+  var quiz=$('#quiz'),qi=0,score=0,marks=[];
+  function esc(t){return t.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/"/g,'&quot;')}
+  function dots(){return '<div class="dots">'+Q.map(function(_,i){return '<i class="'+(marks[i]||(i===qi?'c':''))+'"></i>'}).join('')+'</div>'}
+  function show(){
+    var d=Q[qi];
+    quiz.innerHTML='<img class="roi-head" src="https://files.leadconnectorhq.com/file/6b1833ca869c241de91d03a9/ur-roascoe-cap-arms-crossed.webp" alt="Roi, the Unicorn Marketers mascot, with arms crossed"><div class="qtop">'+dots()+'<span class="qscore">'+score+' of '+Q.length+'</span></div><div class="qctx">Situation '+(qi+1)+' · '+d.c+'</div><h4>'+esc(d.q)+'</h4>'+d.o.map(function(t,i){return '<button class="opt" data-i="'+i+'"><span>'+'ABC'[i]+'</span>'+esc(t)+'</button>'}).join('')+'<div id="rev"></div>';
+    $$('.opt',quiz).forEach(function(b){b.addEventListener('click',function(){pick(+b.dataset.i)})});
+  }
+  function pick(i){
+    var d=Q[qi],ok=i===d.a;if(ok)score++;marks[qi]=ok?'r':'x';
+    $$('.opt',quiz).forEach(function(b,k){b.disabled=true;if(k===d.a)b.classList.add('right');else if(k===i)b.classList.add('wrong')});
+    $('.dots',quiz).outerHTML=dots();$('.qscore',quiz).textContent=score+' of '+Q.length;
+    $('#rev').innerHTML='<div class="reveal"><b>'+(ok?'Same call as the room.':'The room went another way.')+'</b>'+esc(d.w)+'</div><button class="btn" id="next">'+(qi<Q.length-1?'Next situation':'See my score')+'</button>';
+    var n=$('#next');n.addEventListener('click',function(){qi++;qi<Q.length?show():done()});n.focus();
+  }
+  function done(){
+    var m=score===5?['You would hold your own in the room.','Five for five. These calls took experienced operators a full thread to settle.']:score>=3?['Sharp instincts.','You matched the room on most of these. The misses are the kind a second expert opinion catches.']:['These are harder than they look.','Each one stumped an experienced operator first, which is why it was brought to the room.'];
+    quiz.innerHTML='<div class="final"><div class="big">'+score+'/5</div><h4>'+m[0]+'</h4><p>'+m[1]+'</p><button class="btn" id="again">Try again</button></div>';
+    $('#again').addEventListener('click',function(){qi=0;score=0;marks=[];show()});
+  }
+  show();
+
+  // calculator split bar
+  function split(){
+    var n=ids.map(function(i){var x=parseFloat(i.value);return isFinite(x)&&x>0?x:0});
+    var rev=n[0],cost=Math.min(rev,n[1]+n[2]+n[3]),pc=rev>0?cost/rev*100:100;
+    $('#split .s-cost').style.width=pc+'%';$('#split .s-cpa').style.width=(100-pc)+'%';
+  }
+  ids.forEach(function(i){i.addEventListener('input',split)});split();
+
+
+  // sticky mobile CTA: hide once the closing section is on screen
+  var mc=$('#mcta');
+  if('IntersectionObserver' in window){new IntersectionObserver(function(es){mc.classList.toggle('off',es[0].isIntersecting)},{threshold:.05}).observe($('#apply'))}
+})();});</script>
